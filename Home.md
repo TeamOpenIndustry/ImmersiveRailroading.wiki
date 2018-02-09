@@ -9,4 +9,4 @@ Immersive railroading is a mod for Minecraft with integration to Immersive railr
 
 [casting basin]
 
-[plate rolling machine]
+[plate rolling machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/plate-rolling-machine)
