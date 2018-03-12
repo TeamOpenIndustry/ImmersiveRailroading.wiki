@@ -1,20 +1,20 @@
 ![](https://i.imgur.com/awyY1y7.png)
 ***
 
-Immersive railroading is a mod for Minecraft with integration to Immersive railroading that uses Track API (download [here](https://minecraft.curseforge.com/projects/track-api))
+Immersive Railroading is a mod for Minecraft with Immersive Engineering integration that uses Track API (download [here](https://minecraft.curseforge.com/projects/track-api))
 
 [![](https://i.imgur.com/n7SWaP3.png)](https://github.com/cam72cam/ImmersiveRailroading/wiki/guides)
 
-looking for some new stuff to add to your immersive railroading? come check out the resource packs here [linkimg]
+Want new looks and more detailed textures? Come check out the resource packs here [linkimg]
 
 ***
 
-[blueprint book](https://github.com/cam72cam/ImmersiveRailroading/wiki/book)
+[Blueprint Book](https://github.com/cam72cam/ImmersiveRailroading/wiki/Blueprint Book)
 
-[boiler machine]
+[Boiler Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Boiler-Roller)
 
-[track rolling machine]
+[Track Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller)
 
-[casting basin](https://github.com/cam72cam/ImmersiveRailroading/wiki/casting)
+[Casting Basin](https://github.com/cam72cam/ImmersiveRailroading/wiki/casting)
 
-[plate rolling machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/plate-rolling-machine)
+[Plate Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/plate-rolling-machine)
