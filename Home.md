@@ -3,7 +3,7 @@
 
 Immersive Railroading is a mod for Minecraft with Immersive Engineering integration that uses Track API (download [here](https://minecraft.curseforge.com/projects/track-api))
 
-[![](https://i.imgur.com/n7SWaP3.png)](https://github.com/cam72cam/ImmersiveRailroading/wiki/Getting Started)
+[![](https://i.imgur.com/n7SWaP3.png)](https://github.com/cam72cam/ImmersiveRailroading/wiki/Getting-Started)
 
 Want new looks and more detailed textures? Come check out the resource packs here [linkimg]
 
