@@ -4,4 +4,5 @@ When ready, create a [Blueprint Book](https://github.com/cam72cam/ImmersiveRailr
 
 Setting up a clear, level space at least 2 chunks by 2 chunks is recommended, so that there is enough space for constructing machinery and rolling stock. The first machines one will need are the [Casting Basin](https://github.com/cam72cam/ImmersiveRailroading/wiki/Casting-Basin) and [Track Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller) to create tracks. Making tracks requires a Track Frame, which is made in the Casting Basin.
 
-Next, place down at least 2 lengths of track end-to-end to have enough space to place a Frame on the rails, which is created in the Casting Basin. 
+Next, place down at least 2 lengths of track end-to-end to have enough space to place a Frame on the rails, which is created in the Casting Basin. Make sure your Frame and Track gauges match up! With the Frame in hand, right-click the railbed to place it. Then, with the Large Wrench in hand, right-click the Frame. It will list the parts needed to complete the piece of stock, and which machines are needed in order to make those parts. For example, a newly placed A1 Peppercorn Frame will list out that it needs 2 Cylinders, which are made in the Casting Basin and then processed in the [Steam Hammer](https://github.com/cam72cam/ImmersiveRailroading/wiki/Steam-Hammer).
+
