@@ -1,0 +1,1 @@
+6 wide, 8 deep, 1 high. Offset with 2 blocks to player's left, 3 blocks to right. Needs 24 Stone Slab, 4 Heavy Engineering Block, 8 Light Engineering Block.
