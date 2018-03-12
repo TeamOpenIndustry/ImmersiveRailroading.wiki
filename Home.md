@@ -12,7 +12,7 @@ Want new looks and more detailed textures? Come check out the resource packs her
 [Blueprint Book](https://github.com/cam72cam/ImmersiveRailroading/wiki/Blueprint-Book) · [Track Blueprint](https://github.com/cam72cam/ImmersiveRailroading/wiki/Blueprint-Book)
 
 ## Machines
-[Boiler Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Boiler-Roller) · [Track Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller) · [Casting Basin](https://github.com/cam72cam/ImmersiveRailroading/wiki/Casting-Basin) · [Plate Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Plate-Rolling-Machine)
+[Track Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller) · [Casting Basin](https://github.com/cam72cam/ImmersiveRailroading/wiki/Casting-Basin) · [Steam Hammer](https://github.com/cam72cam/ImmersiveRailroading/wiki/Steam-Hammer) · [Plate Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Plate-Rolling-Machine) · [Boiler Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Boiler-Roller)
 
 ## Parts
 WIP. Check back later!
