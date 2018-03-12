@@ -6,6 +6,6 @@ Power is input through the top of the machine, on the color-coded orange block.
 
 ![The Basin before assembly](https://i.imgur.com/2AINSIl.png)
 
-The Basin creates different parts for rolling stock, specifically wheels and frames. The Gauge selector changes between gauges.
+The Basin creates different parts for rolling stock, specifically wheels and frames, as well as the Rail Cast for use with the [Track Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller). The Gauge selector changes between gauges.
 
 To create a selected part, drop Steel Blocks into the Basin and make sure it has power. The part will be created in short order - right-click on the Basin with an empty slot to retrieve the part.
