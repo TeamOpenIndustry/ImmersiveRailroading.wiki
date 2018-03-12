@@ -1,1 +1,5 @@
-6 wide, 8 deep, 1 high. Offset with 2 blocks to player's left, 3 blocks to right. Needs 24 Stone Slab, 4 Heavy Engineering Block, 8 Light Engineering Block.
+The Boiler Roller turns Boiler Plates created in the [Plate Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Plate-Rolling-Machine) into the needed boiler pieces for a given steam locomotive.
+
+A Boiler Roller needs a clear space that is 6 blocks wide, 8 blocks deep, and 1 block high. When placed, it is centered on the left-middle block of the 6 block width. Placing the machine requires 24 Stone Slabs, 4 Heavy Engineering Blocks, and 8 Light Engineering Blocks.
+
+To operate, the machine needs RF power, which is input through the orange-yellow colored block on the left front of the machine. The roller creates the appropriate part automatically - just have a boilerplate in hand and right-click the machine. After a few moments, the flat plate will be rolled - right-click the machine with an empty hand to pick it up.
