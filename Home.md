@@ -9,7 +9,7 @@ Want new looks and more detailed textures? Come check out the resource packs her
 
 ***
 
-[Blueprint Book](https://github.com/cam72cam/ImmersiveRailroading/wiki/Blueprint Book)
+[Blueprint Book](https://github.com/cam72cam/ImmersiveRailroading/wiki/Blueprint-Book)
 
 [Boiler Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Boiler-Roller)
 
