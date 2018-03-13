@@ -5,7 +5,7 @@ Immersive Railroading is a mod for Minecraft with Immersive Engineering integrat
 
 [Getting Started](https://github.com/cam72cam/ImmersiveRailroading/wiki/Getting-Started)
 
-Want new looks and more detailed textures? Come check out the resource packs here [linkimg]
+Want new looks and more detailed textures? Come check out the resource packs [here](https://minecraft.curseforge.com/projects/immersive-railroading)
 
 ***
 ## Tools
