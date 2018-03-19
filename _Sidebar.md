@@ -10,6 +10,5 @@
 ### [Steam Hammer](https://github.com/cam72cam/ImmersiveRailroading/wiki/Steam-Hammer)
 ### [Plate Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Plate-Rolling-Machine)
 ### [Boiler Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Boiler-Roller)
-## Parts
 ## Locomotives
 ## Rolling Stock
