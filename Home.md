@@ -14,9 +14,6 @@ Want new looks and more detailed textures? Come check out the [resource packs](h
 ## Machines
 [Track Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller) · [Casting Basin](https://github.com/cam72cam/ImmersiveRailroading/wiki/Casting-Basin) · [Steam Hammer](https://github.com/cam72cam/ImmersiveRailroading/wiki/Steam-Hammer) · [Plate Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Plate-Rolling-Machine) · [Boiler Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Boiler-Roller)
 
-## Parts
-WIP. Check back later!
-
 ## Locomotives
 WIP. Check back later!
 
