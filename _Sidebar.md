@@ -1,6 +1,7 @@
 # [Home](https://github.com/cam72cam/ImmersiveRailroading/wiki)
 ## Guides
 ### [Getting Started](https://github.com/cam72cam/ImmersiveRailroading/wiki/Getting-Started)
+### [Track placement](https://github.com/cam72cam/ImmersiveRailroading/wiki/track-placement)
 ## Tools
 ### [Blueprint Book](https://github.com/cam72cam/ImmersiveRailroading/wiki/Blueprint-Book)
 ### [Track Blueprint](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Blueprint)
