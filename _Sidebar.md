@@ -4,6 +4,7 @@
 ## Tools
 ### [Blueprint Book](https://github.com/cam72cam/ImmersiveRailroading/wiki/Blueprint-Book)
 ### [Track Blueprint](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Blueprint)
+### [Coupling-Hook](https://github.com/cam72cam/ImmersiveRailroading/wiki/Coupling-Hook)
 ## Machines
 ### [Track Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller)
 ### [Casting Basin](https://github.com/cam72cam/ImmersiveRailroading/wiki/Casting-Basin)
