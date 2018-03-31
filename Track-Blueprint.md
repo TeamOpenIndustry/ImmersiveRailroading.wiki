@@ -1,5 +1,37 @@
+## Overview
+
 This tool is used to lay down rails for rolling stock to travel on. It is crafted with a piece of paper and six Steel Ingots in an H shape, like so:
 
 ![Track Blueprint crafting recipe](https://i.imgur.com/3yOCBiV.png)
 
-With the blueprint in hand, right-click in midair to change its settings. Right-click a block to place the railbed, which requires Track Segments from the [Track Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller) and Treated Wood Planks.
+With the blueprint in hand, right-click in midair to change its settings. Right-click a block to place the railbed, which requires Track Segments from the [Track Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller) and Treated Wood Planks (Normal planks if IE is not installed).
+
+## In game UI
+
+![UI](https://i.imgur.com/wWEqawX.png)
+
+## Settings
+
+### Type:
+
+This setting determines what shape your track will take.  Current options are Straight, Crossing, Slope, Turn, and Switch.
+
+### Length:
+
+This setting determines how many blocks long the piece of track is.
+
+### Turn Degrees:
+
+This setting shows up only for Turn and Switch types.  It determines how large/long the turn's angle should be.
+
+### Rail Bed:
+
+This setting determines what visual rail bed should be placed between the rail ties.  This option is useful for debugging when you want to see where the track blocks will actually be placed.  Entries are pulled from the railBed ore dictionary and can be added to.
+
+![Brick Rail Bed](https://i.imgur.com/Zu2VdHP.png)
+
+### Rail Bed Fill:
+
+This setting is useful for building bridges.  It auto-places blocks from your inventory under the rail bed as it builds the tracks.  It uses the same railBed ore dictionary.
+
+![Bed Fill](https://i.imgur.com/zErK2Jt.png)
