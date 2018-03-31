@@ -8,7 +8,7 @@ With the blueprint in hand, right-click in midair to change its settings. Right-
 
 ## In game UI
 
-![UI](https://i.imgur.com/wWEqawX.png)
+![UI](https://i.imgur.com/sQJ20WA.png)
 
 ## Settings
 
