@@ -1,0 +1,24 @@
+Open Computers is currently the preferred way to automate your Immersive Railroading railway
+
+Placing a Adaptor next to or under a Detector Augment provides the following functions under components.ir_augment_detector:
+
+* info(): returns information about the stock/locomotive overhead
+* consist(): returns summary information about the full train overhead
+* getTag(): returns the stock/locomotive tag
+* setTag(string): sets the stock/locomotive tag
+* getPos(): returns the augment's position
+* getAugmentType(): returns the augment's type
+
+Placing a Adaptor next to or under a Loco Control Augment provides the following functions under components.ir_augment_control:
+
+* setThrottle(number): Sets the throttle to a value between -1 and 1 (reverse/forward)
+* setBrake(number): Sets the brake to a value between 0 and 1
+* horn(): fires off the locomotive's horn
+* getPos(): returns the augment's position
+* getAugmentType(): returns the augment's type
+
+These augments will also fire opencomputers events.  You can listen for them with
+
+
+![setup](https://i.imgur.com/W7Y6Ohz.png)
+![code](https://i.imgur.com/BVv44dG.png)
