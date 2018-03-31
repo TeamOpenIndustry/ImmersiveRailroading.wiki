@@ -46,3 +46,16 @@ This setting determines how the track should be locked to the rail bed.
 * Pixels: Allows free placement of the track
 * Pixels Locked: Allows free placement of the track forward and backward, but locks side to side motion
 
+### Gauge:
+
+This setting determines what gauge the track should be built at
+
+### Place Blueprint:
+
+You can place down a blueprint which renders the track in-world.  This allows you to plan, move and shape the track as you go.
+
+Right clicking on a placed blueprint will allow you to change the settings without having to replace it.
+
+Shift + right clicking on a placed blueprint will allow you to shift it's position if it is in any mode except Fixed.
+
+Breaking the block will remove the blueprint.  Shift + breaking the block will attempt to place the blueprint.
