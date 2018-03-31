@@ -35,3 +35,14 @@ This setting determines what visual rail bed should be placed between the rail t
 This setting is useful for building bridges.  It auto-places blocks from your inventory under the rail bed as it builds the tracks.  It uses the same railBed ore dictionary.
 
 ![Bed Fill](https://i.imgur.com/zErK2Jt.png)
+
+### Position:
+
+This setting determines how the track should be locked to the rail bed.
+
+* Fixed: Locks the track directly to the rail bed, no flexibility at all
+* Pixels: Allows free placement of the track (rounded to the nearest 16th of a block)
+* Pixels Locked: Allows free placement of the track forward and backward, but locks side to side motion
+* Pixels: Allows free placement of the track
+* Pixels Locked: Allows free placement of the track forward and backward, but locks side to side motion
+
