@@ -17,7 +17,9 @@ Placing a Adaptor next to or under a Loco Control Augment provides the following
 * getPos(): returns the augment's position
 * getAugmentType(): returns the augment's type
 
-These augments will also fire opencomputers events.  You can listen for them with
+These augments will also fire opencomputers events.  You can listen for them with:
+
+event_name, net_address, augment_type, stock_uuid = event.pull("ir_train_overhead")
 
 
 ![setup](https://i.imgur.com/W7Y6Ohz.png)
