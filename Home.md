@@ -1,18 +1,10 @@
 ![](https://i.imgur.com/awyY1y7.png)
 ***
 
-Immersive Railroading is a mod for Minecraft with Immersive Engineering integration that uses Track API ([Download Here](https://minecraft.curseforge.com/projects/track-api))
-Want new looks and more detailed textures? Come check out the [resource packs](https://minecraft.curseforge.com/projects/immersive-railroading)
+Immersive Railroading is a Minecraft mod for 1.12, 1.11, and 1.10.
+
+It adds a new transport system (item, fluids, players, animals, villagers) to the game. It is based on real world physics (where possible) and uses life size models to convey the true scale and grandeur of Railroading.
 
 ***
-## Tools
-[Blueprint Book](https://github.com/cam72cam/ImmersiveRailroading/wiki/Blueprint-Book) · [Track Blueprint](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Blueprint)
 
-## Machines
-[Track Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller) · [Casting Basin](https://github.com/cam72cam/ImmersiveRailroading/wiki/Casting-Basin) · [Steam Hammer](https://github.com/cam72cam/ImmersiveRailroading/wiki/Steam-Hammer) · [Plate Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Plate-Rolling-Machine) · [Boiler Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Boiler-Roller)
-
-## Locomotives
-WIP. Check back later!
-
-## Rolling Stock
-WIP. Check back later!
+Want new looks and more detailed textures? Come check out the [resource packs](https://minecraft.curseforge.com/projects/immersive-railroading)
