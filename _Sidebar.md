@@ -13,3 +13,9 @@
 ### [Steam Hammer](https://github.com/cam72cam/ImmersiveRailroading/wiki/Steam-Hammer)
 ### [Plate Rolling Machine](https://github.com/cam72cam/ImmersiveRailroading/wiki/Plate-Rolling-Machine)
 ### [Boiler Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Boiler-Roller)
+## Augments
+### [Detector](https://github.com/cam72cam/ImmersiveRailroading/wiki/Augment-Detector)
+### [Locomotive Control](https://github.com/cam72cam/ImmersiveRailroading/wiki/Augment-Control)
+### [Item Loader/Unloader](https://github.com/cam72cam/ImmersiveRailroading/wiki/Augment-Item)
+### [Fluid Loader/Unloader](https://github.com/cam72cam/ImmersiveRailroading/wiki/Augment-Fluid)
+### [Speed Retarder](https://github.com/cam72cam/ImmersiveRailroading/wiki/Augment-Speed-Retarder)
