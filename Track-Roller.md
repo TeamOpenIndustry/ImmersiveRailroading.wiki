@@ -5,3 +5,9 @@ The Track Roller requires a clear, level space that is 30 blocks deep, 2 blocks 
 The Track Roller requires power to operate, which can be input at the top of the multiblock via any RF/IF-compatible method of power transfer. To create track sections, make a Rail Casting in the [Casting Basin](https://github.com/cam72cam/ImmersiveRailroading/wiki/Casting-Basin) and, with the casting in hand, right-click the Track Roller. After the animation completes, right-click the multiblock to receive 10 track segments in a given gauge.
 
 These Track Segments are used with the [Track Blueprint](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Blueprint) to lay down sections of track.
+
+It requires:
+24 x Stone Slab
+ 4 x Heavy Engineering Block
+ 8 x Light Engineering Block
+

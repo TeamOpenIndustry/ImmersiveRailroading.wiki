@@ -6,6 +6,14 @@ The Basin creates different parts for rolling stock, specifically wheels and fra
 
 ![The Basin before assembly](https://i.imgur.com/BpYYUXC.png)
 
+It requires:
+114 x Stone Bricks
+ 15 x Heavy Engineering Block
+126 x Sand
+ 86 x Blast Brick
+ 63 x Steel Scaffolding
+
+
 Power is input through the top of the machine, on the color-coded yellow/orange block.
 
 ## Usage
