@@ -20,3 +20,5 @@
 ### [Item Loader/Unloader](https://github.com/cam72cam/ImmersiveRailroading/wiki/Augment-Item)
 ### [Fluid Loader/Unloader](https://github.com/cam72cam/ImmersiveRailroading/wiki/Augment-Fluid)
 ### [Speed Retarder](https://github.com/cam72cam/ImmersiveRailroading/wiki/Augment-Speed-Retarder)
+## Info
+### [Performance](https://github.com/cam72cam/ImmersiveRailroading/wiki/Rolling-stock-performance)
