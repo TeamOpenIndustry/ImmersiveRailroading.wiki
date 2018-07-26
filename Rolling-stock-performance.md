@@ -2,7 +2,7 @@ You will encounter higher frame drops at these triangle counts:
 -decent gaming pc: 1.000.000 tris
 -higher end gaming pc: 2.000.000 tris
 
-NOTE: Only tris you are currently looking at / are visible will add to that value.
+NOTE: Only tris you are currently looking at / that are visible will add to that value.
 
 # Immersive Railroading:
 * A5 Switcher - 28,700 tris
