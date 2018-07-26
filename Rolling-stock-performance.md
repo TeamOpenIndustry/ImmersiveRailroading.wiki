@@ -38,3 +38,16 @@ NOTE: Only tris you are currently looking at / that are visible will add to that
 * skookum tender - 21,935 tris
 * A1 Peppercorn tender - 7,410 tris
 * Big Boy tender - 24,241 tris
+* 
+* 70t hopper slsf - 22,215 tris
+* Boxcar X26 - 31,799 tris
+* drgw 1000class gondola - 22,108 tris
+* drgw 1000class boxcar - 24,380 tris
+* drgw 1000class stockcar - 23,360 tris
+* drgw rail&tie cart - 20,644 tris
+* dw gondola - 10,506 tris
+* prr flatcar - 36,908 tris
+* Russel snowplow - 13,932 tris
+* usra boxcar class40 - 17,504 tris
+* usra hopper 55t - 17,771 tris
+* attx flatcar - 20,292 tris
