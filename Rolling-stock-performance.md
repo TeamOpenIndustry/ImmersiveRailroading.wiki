@@ -26,7 +26,7 @@ NOTE: Only tris you are currently looking at / are visible will add to that valu
 * Skookum - 68,595 tris
 * A1 Peppercorn - 32,449 tris
 * Big Boy - 69,069
-
+* 
 * A5 Switcher tender - 16,420 tris
 * BR 01 tender - 16,310 tris
 * class 38 tender - 33,159 tris
