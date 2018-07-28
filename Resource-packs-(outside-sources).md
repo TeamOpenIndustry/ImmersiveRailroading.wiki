@@ -33,6 +33,8 @@ Many users have made resource packs of rolling stock and engines. This list is (
 [CL08 Resource Pack](https://drive.google.com/drive/folders/12bt6lddLJ4ym64dxI-nGlYVR5NQ8Rj7x)
 * Copntains CL08 Diesel locomotive
 
-
+[America Cabooses - zip file](https://cdn.discordapp.com/attachments/416318597875367956/468970499763077146/American_Caboose_Pack_v1.0.zip)
+* NOTE: this is a download from the discord server, unknown how long it will be active
+* Contains: American cabooses
 
 
