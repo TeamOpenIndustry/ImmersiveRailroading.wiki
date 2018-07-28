@@ -22,3 +22,4 @@
 ### [Speed Retarder](https://github.com/cam72cam/ImmersiveRailroading/wiki/Augment-Speed-Retarder)
 ## Info
 ### [Performance](https://github.com/cam72cam/ImmersiveRailroading/wiki/Rolling-stock-performance)
+### [Resource Packs](https://github.com/cam72cam/ImmersiveRailroading/wiki/Resource-packs-(outside-sources))
