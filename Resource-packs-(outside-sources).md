@@ -1,0 +1,38 @@
+Many users have made resource packs of rolling stock and engines. This list is (unfortuantly) incomplete, and comprised of those listed in the Discord "Resouce-Packs" channel. Packs are listed roughly in newest to oldest publication
+
+[D&RGW Narrow Gauge Pack - IR](https://minecraft.curseforge.com/projects/d-rgw-narrow-gauge-pack-ir)
+* Gauge: Narrow
+* Contains:  Steam locomotives, cars, and MOW equipment for the D&RGW. Aprox 1901-1951
+
+[Small Gauge Goodies for Immersive Railroading](https://minecraft.curseforge.com/projects/small-gauge-goodies-for-immersive-railroading)
+* Gauge:Narrow
+* Contains Steam locomotive, Freight cars
+
+[Superliners + More](https://minecraft.curseforge.com/projects/trains-ir-superliners-more)
+*"At last, modern North American passenger stock is realized in Minecraft. This pack aims to add modern standard-gauge stock"
+* Containes: hi-rail truck 'locomotive', and Superliner Passenger cars
+
+[CD Pack for IR](https://minecraft.curseforge.com/projects/cd-pack-for-ir)
+* "This little resourcepack adds a variety of Czech passenger cars and locomotives"
+* Contains: (Diesel?) locomotives, Passenger cars
+
+
+[ir-heavy-industrial-resourcepack](https://minecraft.curseforge.com/projects/ir-heavy-industrial-resourcepack)
+* Heavy freight engines and cars, misc other cars
+* Gauge: standard, and Narrow
+* Contains: Steam and Diesel locomotive, Freight cars, minecart
+
+[Immersive Railroading Legacy](https://minecraft.curseforge.com/projects/immersive-railroading-legacy)
+* "With the advent of Immersive Railroading 1.0, a few of the older style models have been retired.  If you still wish to use them, I have uploaded this resource pack."
+* Guage: Standard
+* Contains: Diesel locomotive, Freight cars
+
+[GWR Addon](https://drive.google.com/drive/folders/19S8vmwAk2lw7YPrAnuGkRZqFvV0QqeR2)
+* Contains Passenger and Freight cars
+
+[CL08 Resource Pack](https://drive.google.com/drive/folders/12bt6lddLJ4ym64dxI-nGlYVR5NQ8Rj7x)
+* Copntains CL08 Diesel locomotive
+
+
+
+
