@@ -3,6 +3,12 @@
 The Basin creates different parts for rolling stock, specifically wheels and frames, as well as the Rail Cast for use with the [Track Roller](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Roller). The Gauge selector changes between gauges.
 
 ## Construction
+It is built from:
+* 114 x Stone Bricks
+*  15 x Heavy Engineering Block
+* 126 x Sand
+*  86 x Blast Brick
+*  63 x Steel Scaffolding
 
 ![The Basin before assembly](https://i.imgur.com/BpYYUXC.png)
 
