@@ -2,7 +2,7 @@ The Track Roller is used to create track pieces for use with Track Blueprints.
 
 The Track Roller requires a clear, level space that is 30 blocks deep, 2 blocks wide, and 3 blocks tall. When placed, the short side will be facing the player, and offset 1 block to the right. After placing, right-click with a Large Wrench anywhere on the arrangement of blocks to assemble the machine.
 
-* It is built from:
+It is built from:
 * 24 x Stone Slab
 *  4 x Heavy Engineering Block
 *  8 x Light Engineering Block
