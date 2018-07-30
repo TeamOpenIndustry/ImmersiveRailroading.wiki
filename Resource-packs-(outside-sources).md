@@ -31,7 +31,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 
 
 [Small Gauge Goodies for Immersive Railroading](https://minecraft.curseforge.com/projects/small-gauge-goodies-for-immersive-railroading)
-* Gauge:Narrow
+* Gauge:Minecraft
 * Contains Steam locomotive, Freight cars
 
 [Superliners + More](https://minecraft.curseforge.com/projects/trains-ir-superliners-more)
