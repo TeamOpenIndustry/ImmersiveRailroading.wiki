@@ -4,6 +4,8 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * NOTE: this is a download from the discord server, unknown how long it will be active
 * Contains: American cabooses
 
+[American Passenger Pack - IR](https://minecraft.curseforge.com/projects/american-passenger-pack-ir)
+* Contains: ATSF and Amtrack passenger and baggage cars
 
 [CD Pack for IR](https://minecraft.curseforge.com/projects/cd-pack-for-ir)
 * "This little resourcepack adds a variety of Czech passenger cars and locomotives"
