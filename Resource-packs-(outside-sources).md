@@ -1,7 +1,7 @@
 Many users have made resource packs of rolling stock and engines. This list is (unfortuantly) incomplete, and comprised of those listed in the Discord "Resouce-Packs" channel. 
 
 [America Cabooses - zip file](https://cdn.discordapp.com/attachments/416318597875367956/468970499763077146/American_Caboose_Pack_v1.0.zip)
-* NOTE: this is a download from the discord server, unknown how long it will be active
+* Warning: from Discord, so URL may not work
 * Contains: American cabooses
 
 [American Passenger Pack - IR](https://minecraft.curseforge.com/projects/american-passenger-pack-ir)
@@ -30,6 +30,13 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Heavy freight engines and cars, misc other cars
 * Gauge: standard, and Narrow
 * Contains: Steam and Diesel locomotive, Freight cars, minecart
+
+[Narrow Industrial?](https://cdn.discordapp.com/attachments/416318597875367956/478324912507977738/NarrowIndustrial.zip)
+* Warning: From Discord, so may url may not work
+* Gauge: Narrow?
+* Contains: British Steam Kerr Stuart Skylark and Wren, a flatcar with & w/o crates, a 4 plank wagon, and a brake van
+
+
 
 
 [Small Gauge Goodies for Immersive Railroading](https://minecraft.curseforge.com/projects/small-gauge-goodies-for-immersive-railroading)
