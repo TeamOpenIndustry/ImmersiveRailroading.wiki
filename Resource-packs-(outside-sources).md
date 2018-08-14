@@ -33,7 +33,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 
 [Narrow Industrial?](https://cdn.discordapp.com/attachments/416318597875367956/478324912507977738/NarrowIndustrial.zip)
 * Warning: From Discord, so may url may not work
-* Gauge: Narrow?
+* Gauge: Minecraft
 * Contains: British Steam Kerr Stuart Skylark and Wren, a flatcar with & w/o crates, a 4 plank wagon, and a brake van
 
 
