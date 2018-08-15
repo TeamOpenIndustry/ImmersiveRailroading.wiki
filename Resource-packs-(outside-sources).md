@@ -7,6 +7,12 @@ Many users have made resource packs of rolling stock and engines. This list is (
 [American Passenger Pack - IR](https://minecraft.curseforge.com/projects/american-passenger-pack-ir)
 * Contains: ATSF and Amtrack passenger and baggage cars
 
+[Amtrak+](https://minecraft.curseforge.com/projects/amtrak-plus)
+*"At last, modern North American passenger stock is realized in Minecraft. This pack aims to add modern standard-gauge stock"
+* Containes: hi-rail truck 'locomotive', F59PHI (3 liveries), Superliner Passenger cars (multiple liveries)
+* Old name: Superliners + More
+
+
 [CD Pack for IR](https://minecraft.curseforge.com/projects/cd-pack-for-ir)
 * "This little resourcepack adds a variety of Czech passenger cars and locomotives"
 * Contains: (Diesel?) locomotives, Passenger cars
@@ -37,12 +43,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Contains: British Steam Kerr Stuart Skylark and Wren, a flatcar with & w/o crates, a 4 plank wagon, and a brake van
 
 
-
-
 [Small Gauge Goodies for Immersive Railroading](https://minecraft.curseforge.com/projects/small-gauge-goodies-for-immersive-railroading)
 * Gauge:Minecraft
 * Contains Steam locomotive, Freight cars
 
-[Superliners + More](https://minecraft.curseforge.com/projects/trains-ir-superliners-more)
-*"At last, modern North American passenger stock is realized in Minecraft. This pack aims to add modern standard-gauge stock"
-* Containes: hi-rail truck 'locomotive', and Superliner Passenger cars
