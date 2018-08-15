@@ -8,7 +8,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Contains: ATSF and Amtrack passenger and baggage cars
 
 [Amtrak+](https://minecraft.curseforge.com/projects/amtrak-plus)
-*"At last, modern North American passenger stock is realized in Minecraft. This pack aims to add modern standard-gauge stock"
+* "At last, modern North American passenger stock is realized in Minecraft. This pack aims to add modern standard-gauge stock"
 * Containes: hi-rail truck 'locomotive', F59PHI (3 liveries), Superliner Passenger cars (multiple liveries)
 * Old name: Superliners + More
 
