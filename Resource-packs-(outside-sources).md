@@ -35,7 +35,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 
 [Immersive Railroading Legacy](https://minecraft.curseforge.com/projects/immersive-railroading-legacy)
 * Description: "With the advent of Immersive Railroading 1.0, a few of the older style models have been retired.  If you still wish to use them, I have uploaded this resource pack."
-* Author: (Discord) cam72cam#0558
+* Author: (Discord) cam72cam#0558 [cam72cam](https://minecraft.curseforge.com/members/cam72cam)
 * Guage: Standard
 * Contains: Diesel locomotive, Freight cars
 
