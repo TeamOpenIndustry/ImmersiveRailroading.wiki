@@ -46,6 +46,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Contains: Steam and Diesel locomotive, Freight cars, minecart
 
 [Narrow Industrial]( https://minecraft.curseforge.com/projects/narrow-industrial-for-immersive-railroading)
+* Description: "Minecraft Gauge industrial trains for Immersive Railroading."
 * Author: (Discord) Dank_London#7770 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
 * Gauge: Minecraft
 * Contains: British Steam Kerr Stuart Skylark and Wren, a flatcar with & w/o crates, a 4 plank wagon, and a brake van
