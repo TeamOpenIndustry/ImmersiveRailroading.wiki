@@ -55,7 +55,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Description: This resource pack aims to bring something a bit different to IR, trains that are intended for Theme Parks!
 * Author: (Discord) Digital Magic#2935  [DJZelex](https://minecraft.curseforge.com/members/DJZelex)
 * Gauge: Minecraft
-* Contain: C>P. Huntington steam locomotive, C.P. Huntington riding cars
+* Contain: Chance Rides C.P. Huntington, C.P. Huntington riding cars
 
 [Narrow Industrial]( https://minecraft.curseforge.com/projects/narrow-industrial-for-immersive-railroading)
 * Description: "Minecraft Gauge industrial trains for Immersive Railroading."
