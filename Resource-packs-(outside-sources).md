@@ -45,6 +45,12 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: standard, and Narrow
 * Contains: Steam and Diesel locomotive, Freight cars, minecart
 
+[IR Live Steam Pack](https://minecraft.curseforge.com/projects/ir-live-steam-pack)
+* Description: Live steam "ridable" gauges
+* Author: (Discord) Digital Magic#2935  [DJZelex](https://minecraft.curseforge.com/members/DJZelex)
+* Gauge: added by pack: 15 inch, 7.5 inch, and 3.5 inch
+* Containes: Steam locos and passenger cars
+
 [IR Theme Park Pack ](https://minecraft.curseforge.com/projects/ir-theme-park-pack)
 * Description: This resource pack aims to bring something a bit different to IR, trains that are intended for Theme Parks!
 * Author: (Discord) Digital Magic#2935  [DJZelex](https://minecraft.curseforge.com/members/DJZelex)
