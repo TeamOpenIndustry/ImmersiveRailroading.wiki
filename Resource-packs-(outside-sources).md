@@ -69,3 +69,8 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge:Minecraft
 * Contains Steam locomotive, Freight cars
 
+
+[Sydney Trains pack - IR](https://minecraft.curseforge.com/projects/sydney-trains-pack-ir)
+* Description: This resource pack adds the famous Sydney Red rattler and the S Set from Sydney
+* Author: (Discord) Lachie1770#7396 [Lachie1770](https://minecraft.curseforge.com/members/Lachie1770)
+* Contains: 'Electric'(overhead catenary) EMUs from Sydney & New South Wales
