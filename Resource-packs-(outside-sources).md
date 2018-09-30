@@ -63,7 +63,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Minecraft
 * Contains: British Steam Kerr Stuart Skylark and Wren, a flatcar with & w/o crates, a 4 plank wagon, and a brake van
 
-[Shannon (or is it Jane?) for Immersive Railroadin](https://minecraft.curseforge.com/projects/shannon-or-is-it-jane-for-immersive-railroading)
+[Shannon (or is it Jane?) for Immersive Railroad](https://minecraft.curseforge.com/projects/shannon-or-is-it-jane-for-immersive-railroading)
 * Description: Adds Wantage Tramway Jane aka Sandy and Potton Railway's 'Shannon'
 * Author: (Discord)  Dank_London#7770 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
 * Gauge: Standard
