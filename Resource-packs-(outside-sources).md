@@ -67,7 +67,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Description: Adds Wantage Tramway Jane aka Sandy and Potton Railway's 'Shannon'
 * Author: (Discord)  Dank_London#7770 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
 * Gauge: Standard
-* Contains: 1 British Steam Locomo (various liveries)
+* Contains: 1 British Steam Loco(various liveries[George England blue only without a development build of IR, currently])
 
 
 [Small Gauge Goodies for Immersive Railroading](https://minecraft.curseforge.com/projects/small-gauge-goodies-for-immersive-railroading)
