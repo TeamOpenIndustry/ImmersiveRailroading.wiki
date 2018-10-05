@@ -44,8 +44,8 @@ Author: (Discord) Thelegend5550#2092
 * Contains: Various cabooses, box car, hopper, autotrack and Husky
 
 [IR American Passenger Addon Pack](https://minecraft.curseforge.com/projects/ir-american-passenger-addon-pack)
-Author: (Discord) Thelegend5550#2092 
-* Contains:?
+* Author: (Discord) Thelegend5550#2092 
+* Contains:EMPTY AT THIS TIME
 
 [IR Aussie Diesel Addon Pack](https://minecraft.curseforge.com/projects/ir-aussie-diesel-addon-pack)
 Author: (Discord) Thelegend5550#2092 
