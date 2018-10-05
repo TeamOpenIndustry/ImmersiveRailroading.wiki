@@ -39,7 +39,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Guage: Standard
 * Contains: Diesel locomotive, Freight cars
 
-[IR American Diesel Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-american-diesel-loco-addon-pack(
+[IR American Diesel Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-american-diesel-loco-addon-pack)
 * Author: (Discord) Thelegend5550#2092 
 * Contains: Diesel Locos: EMD GP38-2, EMD GP9, EMD SD70ACE, EMD SD70MAC, GE P42DC
 
