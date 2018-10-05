@@ -39,15 +39,44 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Guage: Standard
 * Contains: Diesel locomotive, Freight cars
 
+[IR American Freight Addon Pack](https://minecraft.curseforge.com/projects/ir-american-freight-addon-pack)
+Author: (Discord) PyroskE#3822  [Pyromaniak87]https://minecraft.curseforge.com/members/Pyromaniak87) [trainman264](https://minecraft.curseforge.com/members/trainman264)
+* Contains: Various cabooses, box car, hopper, autotrack and Husky
+
+[IR American Passenger Addon Pack](https://minecraft.curseforge.com/projects/ir-american-passenger-addon-pack)
+Author: (Discord) PyroskE#3822  [Pyromaniak87]https://minecraft.curseforge.com/members/Pyromaniak87) [trainman264](https://minecraft.curseforge.com/members/trainman264)
+* Contains:?
+
+[IR Aussie Diesel Addon Pack](https://minecraft.curseforge.com/projects/ir-aussie-diesel-addon-pack)
+Author: (Discord) PyroskE#3822  [Pyromaniak87]https://minecraft.curseforge.com/members/Pyromaniak87) [trainman264](https://minecraft.curseforge.com/members/trainman264)
+* Contains: NSW GR 900
+
+[IR British Freight Addon Pack](https://minecraft.curseforge.com/projects/ir-british-freight-addon-pack)
+Author: (Discord) PyroskE#3822  [Pyromaniak87]https://minecraft.curseforge.com/members/Pyromaniak87) [trainman264](https://minecraft.curseforge.com/members/trainman264)
+* Contains:10 Ton 6 Plank, 13 Ton 5 Plank, 6 Ton Fish Wagon
+
 [IR British Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-british-loco-addon-pack)
 * Author: (Discord) PyroskE#3822  [Pyromaniak87]https://minecraft.curseforge.com/members/Pyromaniak87) [trainman264](https://minecraft.curseforge.com/members/trainman264)
-* Contains: Steqm Locos: Class N2 & GWR King
+* Contains: Steam Locos: Class N2 & GWR King
+
+[IR Custom Diesel Addon Pack](https://minecraft.curseforge.com/projects/ir-custom-diesel-addon-pack)
+* Author: (Discord) PyroskE#3822  [Pyromaniak87]https://minecraft.curseforge.com/members/Pyromaniak87) [trainman264](https://minecraft.curseforge.com/members/trainman264)
+* Contains:diesel GE EMD SD44C 9
 
 [ir-heavy-industrial-resourcepack](https://minecraft.curseforge.com/projects/ir-heavy-industrial-resourcepack)
 * Description:Heavy freight engines and cars, misc other cars
 * author: (Discord) Hanidel#3822 [Angelimar](https://minecraft.curseforge.com/members/Angelimar)
 * Gauge: standard, and Narrow
 * Contains: Steam and Diesel locomotive, Freight cars, minecart
+
+[IR Japanese Locomotive & Rolling Stock Addon](https://minecraft.curseforge.com/projects/japanese-loco-rolling-stock-for-immersive)
+Author: (Discord) PyroskE#3822  [Pyromaniak87]https://minecraft.curseforge.com/members/Pyromaniak87) [trainman264](https://minecraft.curseforge.com/members/trainman264)
+* Contains: "Tokyo 2000 Series"
+
+
+
+
+
 
 [IR Live Steam Pack](https://minecraft.curseforge.com/projects/ir-live-steam-pack)
 * Description: Live steam "ridable" gauges
