@@ -39,6 +39,10 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Guage: Standard
 * Contains: Diesel locomotive, Freight cars
 
+[IR British Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-british-loco-addon-pack)
+* Author: (Discord) PyroskE#3822  [Pyromaniak87]https://minecraft.curseforge.com/members/Pyromaniak87) [trainman264](https://minecraft.curseforge.com/members/trainman264)
+* Contains: Steqm Locos: Class N2 & GWR King
+
 [ir-heavy-industrial-resourcepack](https://minecraft.curseforge.com/projects/ir-heavy-industrial-resourcepack)
 * Description:Heavy freight engines and cars, misc other cars
 * author: (Discord) Hanidel#3822 [Angelimar](https://minecraft.curseforge.com/members/Angelimar)
@@ -72,8 +76,13 @@ Many users have made resource packs of rolling stock and engines. This list is (
 
 [Small Gauge Goodies for Immersive Railroading](https://minecraft.curseforge.com/projects/small-gauge-goodies-for-immersive-railroading)
 * Author: (Discord) Rhea#4858 [Elretha](https://minecraft.curseforge.com/members/Elretha)
-* Gauge:Minecraft
-* Contains Steam locomotive, Freight cars
+* Gauge: Minecraft
+* Contains: Steam locomotive, Freight cars
+
+[Speeder and Speeder Cart Resource Pack - IR](https://minecraft.curseforge.com/projects/speeder-and-speeder-cart-resource-pack-ir)
+* Author: (Discord) Milkypenguin#2018 [milkypenguin123](https://minecraft.curseforge.com/members/milkypenguin123)
+* Gauge: Standard
+* Contains: Speeder and cart
 
 
 [Sydney Trains pack - IR](https://minecraft.curseforge.com/projects/sydney-trains-pack-ir)
