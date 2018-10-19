@@ -30,7 +30,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Contains:  Steam locomotives, cars, and MOW equipment for the D&RGW. Aprox 1901-1951
 
 [friedrichlps-modern-stock-immersiverailroding](https://minecraft.curseforge.com/projects/friedrichlps-modern-stock-immersiverailroding)
-*Author: (Discord) FriedrichLP#2220 [SirFred](https://minecraft.curseforge.com/members/SirFred) 
+* Author: (Discord) FriedrichLP#2220 [SirFred](https://minecraft.curseforge.com/members/SirFred) 
 * Contains: Eanos 155-1, Zacns 98 and a Rbnpss 
 
 
