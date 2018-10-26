@@ -78,7 +78,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 
 [ir-heavy-industrial-resourcepack](https://minecraft.curseforge.com/projects/ir-heavy-industrial-resourcepack)
 * Description:Heavy freight engines and cars, misc other cars
-* author: (Discord) Hanidel#3822 [Angelimar](https://minecraft.curseforge.com/members/Angelimar)
+* author: (Discord) Adam R. K.™#5871 [Angelimar](https://minecraft.curseforge.com/members/Angelimar)
 * Gauge: standard, and Narrow
 * Contains: Steam and Diesel locomotive, Freight cars, minecart
 
