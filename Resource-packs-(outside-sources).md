@@ -80,7 +80,8 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Description:Heavy freight engines and cars, misc other cars
 * author: (Discord) Adam R. K.™#5871 [Angelimar](https://minecraft.curseforge.com/members/Angelimar)
 * Gauge: standard, and Narrow
-* Contains: Steam and Diesel locomotive, Freight cars, minecart
+* Contains: Steam and Diesel locomotives, Freight cars, minecart
+* Multi-texture: Supported
 
 [IR Japanese Locomotive & Rolling Stock Addon](https://minecraft.curseforge.com/projects/japanese-loco-rolling-stock-for-immersive)
 * Author: (Discord) Thelegend5550#2092 
@@ -109,6 +110,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Author: (Discord)  Dank_London#7770 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
 * Gauge: Standard
 * Contains: 1 British Steam Loco(various liveries[George England blue only without a development build of IR, currently])
+* Multi-texture: Supported
 
 
 [Small Gauge Goodies for Immersive Railroading](https://minecraft.curseforge.com/projects/small-gauge-goodies-for-immersive-railroading)
