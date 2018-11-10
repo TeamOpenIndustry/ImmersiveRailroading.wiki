@@ -2,7 +2,7 @@
 ## Guides
 ### [Getting Started](https://github.com/cam72cam/ImmersiveRailroading/wiki/Getting-Started)
 ### [Open Computers](https://github.com/cam72cam/ImmersiveRailroading/wiki/Open-Computers)
-## Tools
+## Crafting
 ### [Blueprint Book](https://github.com/cam72cam/ImmersiveRailroading/wiki/Blueprint-Book)
 ### [Track Blueprint](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Blueprint)
 ### [Large Wrench](https://github.com/cam72cam/ImmersiveRailroading/wiki/Large-Wrench)
