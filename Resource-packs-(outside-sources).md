@@ -98,6 +98,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Author: (Discord) Digital Magic#2935  [DJZelex](https://minecraft.curseforge.com/members/DJZelex)
 * Gauge: Minecraft
 * Contain: Chance Rides C.P. Huntington, C.P. Huntington riding cars
+* Multi-texture: Supported
 
 [Narrow Industrial]( https://minecraft.curseforge.com/projects/narrow-industrial-for-immersive-railroading)
 * Description: "Minecraft Gauge industrial trains for Immersive Railroading."
