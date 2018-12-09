@@ -1,117 +1,187 @@
 Many users have made resource packs of rolling stock and engines. This list is (unfortuantly) incomplete, and comprised of those listed in the Discord "Resouce-Packs" channel. 
 
 [America Cabooses - zip file](https://cdn.discordapp.com/attachments/416318597875367956/468970499763077146/American_Caboose_Pack_v1.0.zip)
+* Warning: This is a Discord link, so it may not work in the future.
+* Description: Adds a caboose in 6 different colors.
 * Author: (Discord) TheGibster#7581
-* Warning: from Discord, so URL may not work
 * Gauge: Standard
 * Contains: American cabooses
+* Texture Variants: Supported
+* Tags: North American Stock, USA Stock, Cabooses, Modern Era
 
 
 [American Passenger Pack - IR](https://minecraft.curseforge.com/projects/american-passenger-pack-ir)
+* Warning: This link is broken at this time.
+* Description: Link broken.
 * Author: (Discord) Lachie1770#7396 [Lachie1770](https://minecraft.curseforge.com/members/Lachie1770)
-* Contains: ATSF and Amtrack passenger and baggage cars
+* Gauge: Standard(?)
+* Contains: ATSF and Amtrak passenger and baggage cars
+* Texture Variants: Support Unknown
+* Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Modern Era
 
 
 [Amtrak+](https://minecraft.curseforge.com/projects/amtrak-plus)
-* Description: "At last, modern North American passenger stock is realized in Minecraft. This pack aims to add modern standard-gauge stock"
+* Warning: Old name is Superliners + More
+* Description: At last, modern North American passenger stock is realized in Minecraft. This pack aims to add modern standard-gauge stock
 * Author: (Discord) DarkRaider#4347 [DarkRaider_km00700](https://minecraft.curseforge.com/members/DarkRaider_km00700)
-* Containes: hi-rail truck 'locomotive', F59PHI (3 liveries), Superliner Passenger cars (multiple liveries)
-* Old name: Superliners + More
+* Gauge: Standard
+* Contains: Hi-rail truck 'locomotive', F59PHI (3 liveries), and Superliner passenger cars (multiple liveries)
+* Texture Variants: Support Unknown
+* Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Modern Era
 
 
 [CD Pack for IR](https://minecraft.curseforge.com/projects/cd-pack-for-ir)
-* Description:"This little resourcepack adds a variety of Czech passenger cars and locomotives"
+* Description: This little resourcepack adds a variety of Czech passenger cars and locomotives
 * Author: (Discord) Jake Steampson (Conductor)#7179 [SteampsonJake]https://minecraft.curseforge.com/members/SteampsonJake
-* Contains: (Diesel?) locomotives, Passenger cars
+* Gauge: Standard
+* Contains: Diesel locomotives and passenger cars
+* Texture Variants: Support Unknown
+* Tags: European Stock, Czech Stock, Passenger Stock, Baggage Stock, Modern Era
 
 
 [CL08 Resource Pack](https://drive.google.com/drive/folders/12bt6lddLJ4ym64dxI-nGlYVR5NQ8Rj7x)
-* Merged into Heavy Industrial
-* Contains: CL08 Diesel locomotive
+* Warning: Merged into Heavy Industrial; No longer updated.
+* Description: Adds a Diesel Locomotive and Minecart
+* Author: (Discord) Adam R. K.™#5871 [Angelimar](https://minecraft.curseforge.com/members/Angelimar)
+* Gauge: Standard
+* Contains: CL08 diesel locomotive
+* Texture Variants: Supported
+* Tags: European Stock, British Stock, Freight Stock, Modern Era
 
 
 [D&RGW Narrow Gauge Pack - IR](https://minecraft.curseforge.com/projects/d-rgw-narrow-gauge-pack-ir)
+* Description: Adds Real stock from the Denver & Rio Grande West Railroad.
 * Author: (Discord) Thomas4peyton#0225 [Thomas4peyton](https://minecraft.curseforge.com/members/Thomas4peyton)
 * Gauge: Narrow
-* Contains:  Steam locomotives, cars, and MOW equipment for the D&RGW. Aprox 1901-1951
+* Contains: Steam locomotives, rolling stock, and MOW equipment for the D&RGW. Aprox 1901-1951
+* Texture Variants: Support Unknown
+* Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Freight Stock, Maintenance of Way Stock, Golden Age Era
 
 
 [friedrichlps-modern-stock-immersiverailroding](https://minecraft.curseforge.com/projects/friedrichlps-modern-stock-immersiverailroding)
-* Author: (Discord) FriedrichLP#2220 [SirFred](https://minecraft.curseforge.com/members/SirFred) 
-* Contains: Eanos 155-1, Zacns 98 and a Rbnpss 
+* Description: Adds some modern stock (mostly german). 
+* Author: (Discord) FriedrichLP#2220 [SirFred](https://minecraft.curseforge.com/members/SirFred)
+* Gauge: Standard
+* Contains: Diesel locomotives and various freight stock
+* Texture Variants: Supported
+* Tags: European Stock, German Stock, Freight Stock, Modern Era
 
 
 [GWR Addon](https://drive.google.com/drive/folders/19S8vmwAk2lw7YPrAnuGkRZqFvV0QqeR2)
+* Description: GWR stuff for Immersive Railroading.
 * Author: (Discord) FriedrichLP#2220
 * Gauge: Standard
-* Contains Passenger and Freight cars
+* Contains Passenger and freight stock
+* Texture Variants: Not Supported
+* Tags: European Stock, British Stock, Pre-Golden Age Era
 
 
 [Immersive Railroading Legacy](https://minecraft.curseforge.com/projects/immersive-railroading-legacy)
-* Description: "With the advent of Immersive Railroading 1.0, a few of the older style models have been retired.  If you still wish to use them, I have uploaded this resource pack."
+* Description: With the advent of Immersive Railroading 1.0, a few of the older style models have been retired.  If you still wish to use them, I have uploaded this resource pack.
 * Author: (Discord) cam72cam#0558 [cam72cam](https://minecraft.curseforge.com/members/cam72cam)
 * Guage: Standard
 * Contains: Diesel locomotive, Freight cars
+* Texture Variants: Not Supported
+* Tags: North American Stock, USA Stock, Modern Era
 
 
 [IR American Diesel Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-american-diesel-loco-addon-pack)
+* Description: Adds American diesels.
 * Author: (Discord) Thelegend5550#2092 
+* Gauge: Standard
 * Contains: Diesel Locos: EMD GP38-2, EMD GP9, EMD SD70ACE, EMD SD70MAC, GE P42DC
+* Texture Variants: Support Unknown
+* Tags: North American Stock, USA Stock, Modern Era
 
 
 [IR American Freight Addon Pack](https://minecraft.curseforge.com/projects/ir-american-freight-addon-pack)
-* Author: (Discord) Thelegend5550#2092 
+* Description: Adds American freight stock.
+* Author: (Discord) Thelegend5550#2092
+* Gauge: Standard
 * Contains: Various cabooses, box car, hopper, autotrack and Husky
+* Texture Variants: Support Unknown
+* Tags: North American Stock, USA Stock, Freight Stock, Modern Era
 
 
 [IR American Passenger Addon Pack](https://minecraft.curseforge.com/projects/ir-american-passenger-addon-pack)
-* Author: (Discord) Thelegend5550#2092 
-* Contains:EMPTY AT THIS TIME
+* Warning: This is just a placeholder; IT IS EMPTY AT THIS TIME
+* Description: TBA
+* Author: (Discord) Thelegend5550#2092
+* Gauge: TBA
+* Contains: TBA
+* Texture Variants: Support TBA
+* Tags: North American Stock, USA Stock, Passenger Stock, Modern Era
 
 
 [IR American Steam Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-american-steam-loco-addon-pack)
+* Description: Adds American steam locomotives.
 * Author: (Discord) Thelegend5550#2092 
-* Contains: Baldwin Decapod, BO P7, Challenger, J1A Texas, J-Class, PS4 Class, S2 Berkhire, T1 & VT 440
+* Gauge: Standard
+* Contains: Baldwin Decapod, BO P7, Challenger, J1A Texas, J-Class, PS4 Class, S2 Berkhire, T1, VT 440, and FEF-3 with Auxiliary tender
+* Texture Variants: Support Unknown
+* Tags: North American Stock, USA Stock, Popular Favorites, Golden Age Era
 
 
 [IR Aussie Diesel Addon Pack](https://minecraft.curseforge.com/projects/ir-aussie-diesel-addon-pack)
+* Description: Adds Australian diesel locomotives.
 * Author: (Discord) Thelegend5550#2092 
+* Gauge: Standard
 * Contains: NSW GR 900
+* Texture Variants: Support Unknown
+* Tags: Oceania Stock, Australian Stock, Modern Era
 
 
 [IR British Freight Addon Pack](https://minecraft.curseforge.com/projects/ir-british-freight-addon-pack)
-* Author: (Discord) Thelegend5550#2092 
-* Contains:10 Ton 6 Plank, 13 Ton 5 Plank, 6 Ton Fish Wagon
+* Description: Adds British freight stock.
+* Author: (Discord) Thelegend5550#2092
+* Gauge: Standard
+* Contains: 10 Ton 6 Plank, 13 Ton 5 Plank, and 6 Ton Fish Wagon
+* Texture Variants: Support Unknown
+* Tags: European Stock, British Stock, Pre-Golden Age Era
 
 
 [IR British Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-british-loco-addon-pack)
-* Author: (Discord) Thelegend5550#2092 
+* Description: Adds British steam locomotives.
+* Author: (Discord) Thelegend5550#2092
+* Gauge: Standard
 * Contains: Steam Locos: Class N2 & GWR King
+* Texture Variants: Not Supported
+* Tags: European Stock, British Stock, Golden Age Era
 
 
 [IR Custom Diesel Addon Pack](https://minecraft.curseforge.com/projects/ir-custom-diesel-addon-pack)
+* Description: Adds a diesel locomotive.
 * Author: (Discord) Thelegend5550#2092 
-* Contains:diesel GE EMD SD44C 9
+* Gauge: Standard
+* Contains: GE EMD SD44C 9
+* Texture Variants: Support Unknown
+* Tags: North American Stock, USA Stock, Modern Era
 
 
 [ir-heavy-industrial-resourcepack](https://minecraft.curseforge.com/projects/ir-heavy-industrial-resourcepack)
-* Description: Heavy freight engines and cars, misc other cars
+* Description: Heavy freight engines and cars, misc other cars.
 * Author: (Discord) Adam R. K.™#5871 [Angelimar](https://minecraft.curseforge.com/members/Angelimar)
-* Gauge: Standard and Narrow
-* Contains: Steam and Diesel locomotives, Freight cars, minecart
-* Multi-texture: Supported
-
+* Gauge: Standard, Narrow
+* Contains: Steam and diesel locomotives, freight stock, and minecart
+* Texture Variants: Supported
+* Tags: North American Stock, European Stock, USA Stock, British Stock, Golden Age Era, Modern Era
 
 [IR Japanese Locomotive & Rolling Stock Addon](https://minecraft.curseforge.com/projects/japanese-loco-rolling-stock-for-immersive)
+* Description: Adds Japanese locomotives and stock. From the land of sushi.
 * Author: (Discord) Thelegend5550#2092 
+* Gauge: Standard
 * Contains: "Tokyo 2000 Series"
+* Texture Variants: Support Unknown
+* Tags: Asian Stock, Japanese Stock, Passenger Stock, Modern Era, Custom Sounds
 
 
 [IR Live Steam Pack](https://minecraft.curseforge.com/projects/ir-live-steam-pack)
-* Description: Live steam "ridable" gauges
-* Author: (Discord) Digital Magic#2935  [DJZelex](https://minecraft.curseforge.com/members/DJZelex)
-* Gauge: added by pack: 15 inch, 7.5 inch, and 3.5 inch
+* Description: Adds Live steam "ridable" gauges.
+* Author: (Discord) Digital Magic#2935 [DJZelex](https://minecraft.curseforge.com/members/DJZelex)
+* Gauge: 15 inch, 7.5 inch, and 3.5 inch; these are added by this pack
 * Contains: Steam locos and passenger cars
+* Texture Variants: Support Unknown
+* Tags: North American Stock, USA Stock, Just for Fun, Golden Age Era
 
 
 [IR Theme Park Pack ](https://minecraft.curseforge.com/projects/ir-theme-park-pack)
@@ -119,47 +189,63 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Author: (Discord) Digital Magic#2935  [DJZelex](https://minecraft.curseforge.com/members/DJZelex)
 * Gauge: Minecraft
 * Contain: Chance Rides C.P. Huntington, C.P. Huntington riding cars
-* Multi-texture: Supported
+* Texture Variants: Supported
+* Tags: North American Stock, USA Stock, Just for Fun, Pre-Golden Age Era
 
 
-[Narrow Industrial]( https://minecraft.curseforge.com/projects/narrow-industrial-for-immersive-railroading)
-* Description: "Minecraft Gauge industrial trains for Immersive Railroading."
+[Narrow Industrial](https://minecraft.curseforge.com/projects/narrow-industrial-for-immersive-railroading)
+* Description: Minecraft Gauge industrial trains for Immersive Railroading.
 * Author: (Discord) Dank_London#7770 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
 * Gauge: Minecraft
 * Contains: British Steam Kerr Stuart Skylark and Wren, a flatcar with & w/o crates, a 4 plank wagon, and a brake van
+* Texture Variants: Supported
+* Tags: European Stock, British Stock, Freight Stock, Pre-Golden Age Era
 
 
 [Shannon (or is it Jane?) for Immersive Railroad](https://minecraft.curseforge.com/projects/shannon-or-is-it-jane-for-immersive-railroading)
-* Description: Adds Wantage Tramway Jane aka Sandy and Potton Railway's 'Shannon'
-* Author: (Discord)  Dank_London#7770 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
+* Description: Adds Wantage Tramway Jane aka Sandy and Potton Railway's 'Shannon'.
+* Author: (Discord) Dank_London#7770 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
 * Gauge: Standard
-* Contains: 1 British Steam Loco(various liveries[George England blue only without a development build of IR, currently])
-* Multi-texture: Supported
-
+* Contains: 1 British Steam Loco(various liveries[George England blue, plain black])
+* Texture Variants: Supported
+* Tags: European Stock, British Stock, Pre-Golden Age Era
 
 [Small Gauge Goodies for Immersive Railroading](https://minecraft.curseforge.com/projects/small-gauge-goodies-for-immersive-railroading)
+* Description: Big locomotives and trains are all well and good, but most of the time in minecraft, smaller railways are needed. This pack aims to support smaller railways, especially useful for survival.
 * Author: (Discord) Rhea#4858 [Elretha](https://minecraft.curseforge.com/members/Elretha)
-* Gauge: Minecraft
+* Gauge: Narrow, Minecraft
 * Contains: Steam locomotive, Freight cars
+* Texture Variants: Support Unknown
+* Tags: European Stock, German(?) Stock, Pre-Golden Age Era
 
 
 [Speeder and Speeder Cart Resource Pack - IR](https://minecraft.curseforge.com/projects/speeder-and-speeder-cart-resource-pack-ir)
+* Warning: Please read the included Known Bugs.txt in the zip file as the most common bugs with the pack as of release are listed in there.
+* Description: The Speeder is un-textured by default and the cart is a basic black color.
 * Author: (Discord) Milkypenguin#2018 [milkypenguin123](https://minecraft.curseforge.com/members/milkypenguin123)
 * Gauge: Standard
 * Contains: Speeder and cart
+* Texture Variants: Support Unknown
+* Tags: Fictional Stock, Passenger Stock, Fictional Era
 
 
 [Sydney Trains pack - IR](https://minecraft.curseforge.com/projects/sydney-trains-pack-ir)
-* Description: This resource pack adds the famous Sydney Red rattler and the S Set from Sydney
+* Description: This resource pack adds the famous Sydney Red rattler and the S Set from Sydney.
 * Author: (Discord) Lachie1770#7396 [Lachie1770](https://minecraft.curseforge.com/members/Lachie1770)
+* Gauge: Standard
 * Contains: 'Electric'(overhead catenary) EMUs from Sydney & New South Wales
+* Texture Variants: Support Unknown
+* Tags: Oceania Stock, Australian Stock, Passenger Stock, Modern Era
 
 
 [Sante Fe Railroad Pack - IR](https://minecraft.curseforge.com/projects/santa-fe-railroad-pack-ir)
+* Description: This Resoucepack focuses around the once mighty Santa Fe, however it will feature other Railroads from the era! Eventually it will also Feature Santa Fe freight (Mostly Santa Fe freight only). It will also feature some Australian Stuff as well.
 * Author: (Discord) Lachie1770#7396 [Lachie1770](https://minecraft.curseforge.com/members/Lachie1770)
 * Gauge: Standard
 * Contains:
-  * Locos: NSW F Set, NSW S Set
-  * Freight (baggage): Budd Baggage car - Amtrak Phase 1, Budd Baggage car - Santa Fe, Budd Baggage car - Vault-tec
-  * Passenger: Budd Daycoach - Amtrak Phase 1, Budd Daycoach - Santa Fe, Budd Daycoach - Vault-tec, Budd Daycoach - Union Pacific, Budd Daycoach - Southern Pacific Daylight, Budd Daycoach - New York Central, NSW F Set trailer car, NSW S Set trailer car
+  - Locos: NSW F Set, NSW S Set
+  - Freight (baggage): Budd Baggage car - Amtrak Phase 1, Budd Baggage car - Santa Fe, Budd Baggage car - Vault-tec
+  - Passenger: Budd Daycoach - Amtrak Phase 1, Budd Daycoach - Santa Fe, Budd Daycoach - Vault-tec, Budd Daycoach - Union Pacific, Budd Daycoach - Southern Pacific Daylight, Budd Daycoach - New York Central, NSW F Set trailer car, NSW S Set trailer car
+* Texture Variants: Support Unknown
+* Tags: North American Stock, Oceania Stock, USA Stock, Australian Stock, Passenger Stock, Freight Stock, Modern Era
 
