@@ -9,6 +9,7 @@ It is built from:
 * 126 x Sand
 *  86 x Blast Brick
 *  63 x Steel Scaffolding
+*   1 x Block of Steel
 
 ![The Basin before assembly](https://i.imgur.com/BpYYUXC.png)
 
