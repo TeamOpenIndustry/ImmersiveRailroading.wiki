@@ -156,7 +156,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 
 
 [Sante Fe Railroad Pack - IR](https://minecraft.curseforge.com/projects/santa-fe-railroad-pack-ir)
-* Author: (Discord) Lachie1770#7396 [link{https://minecraft.curseforge.com/members/Lachie1770#www}][link{}]
+* Author: (Discord) Lachie1770#7396 [Lachie1770](https://minecraft.curseforge.com/members/Lachie1770)
 * Gauge: Standard
 * Contains:
   * Locos: NSW F Set, NSW S Set
