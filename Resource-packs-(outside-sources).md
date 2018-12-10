@@ -7,17 +7,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: American cabooses
 * Texture Variants: Supported
-* Tags: North American Stock, USA Stock, Cabooses, Modern Era
-
-
-[American Passenger Pack - IR](https://minecraft.curseforge.com/projects/american-passenger-pack-ir)
-* Warning: This link is broken at this time.
-* Description: Link broken.
-* Author: (Discord) Lachie1770#7396 [Lachie1770](https://minecraft.curseforge.com/members/Lachie1770)
-* Gauge: Standard(?)
-* Contains: ATSF and Amtrak passenger and baggage cars
-* Texture Variants: Support Unknown
-* Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Modern Era
+* Tags: North American Stock, USA Stock, Cabooses, No Locomotives
 
 
 [Amtrak+](https://minecraft.curseforge.com/projects/amtrak-plus)
@@ -27,7 +17,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: Hi-rail truck 'locomotive', F59PHI (3 liveries), and Superliner passenger cars (multiple liveries)
 * Texture Variants: Support Unknown
-* Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Modern Era
+* Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Diesel Locomotives
 
 
 [CD Pack for IR](https://minecraft.curseforge.com/projects/cd-pack-for-ir)
@@ -36,7 +26,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: Diesel locomotives and passenger cars
 * Texture Variants: Support Unknown
-* Tags: European Stock, Czech Stock, Passenger Stock, Baggage Stock, Modern Era
+* Tags: European Stock, Czech Stock, Passenger Stock, Baggage Stock, Diesel Locomotives
 
 
 [CL08 Resource Pack](https://drive.google.com/drive/folders/12bt6lddLJ4ym64dxI-nGlYVR5NQ8Rj7x)
@@ -46,7 +36,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: CL08 diesel locomotive
 * Texture Variants: Supported
-* Tags: European Stock, British Stock, Freight Stock, Modern Era
+* Tags: European Stock, British Stock, Freight Stock, Diesel Locomotives
 
 
 [D&RGW Narrow Gauge Pack - IR](https://minecraft.curseforge.com/projects/d-rgw-narrow-gauge-pack-ir)
@@ -55,7 +45,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Narrow
 * Contains: Steam locomotives, rolling stock, and MOW equipment for the D&RGW. Aprox 1880-1968
 * Texture Variants: Support Unknown
-* Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Freight Stock, Maintenance of Way Stock, Golden Age Era
+* Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Freight Stock, Maintenance of Way Stock, Steam Locomotives
 
 
 [friedrichlps-modern-stock-immersiverailroding](https://minecraft.curseforge.com/projects/friedrichlps-modern-stock-immersiverailroding)
@@ -64,7 +54,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: Diesel locomotives and various freight stock
 * Texture Variants: Supported
-* Tags: European Stock, German Stock, Freight Stock, Modern Era
+* Tags: European Stock, German Stock, Freight Stock, Diesel Locomotives
 
 
 [GWR Addon](https://drive.google.com/drive/folders/19S8vmwAk2lw7YPrAnuGkRZqFvV0QqeR2)
@@ -73,7 +63,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains Passenger and freight stock
 * Texture Variants: Not Supported
-* Tags: European Stock, British Stock, Pre-Golden Age Era
+* Tags: European Stock, British Stock, No Locomotives
 
 
 [Immersive Railroading Legacy](https://minecraft.curseforge.com/projects/immersive-railroading-legacy)
@@ -82,7 +72,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Guage: Standard
 * Contains: Diesel locomotive, Freight cars
 * Texture Variants: Not Supported
-* Tags: North American Stock, USA Stock, Modern Era
+* Tags: North American Stock, USA Stock, Diesel Locomotives
 
 
 [IR American Diesel Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-american-diesel-loco-addon-pack)
@@ -91,7 +81,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: Diesel Locos: EMD GP38-2, EMD GP9, EMD SD70ACE, EMD SD70MAC, GE P42DC
 * Texture Variants: Support Unknown
-* Tags: North American Stock, USA Stock, Modern Era
+* Tags: North American Stock, USA Stock, Diesel Locomotives
 
 
 [IR American Freight Addon Pack](https://minecraft.curseforge.com/projects/ir-american-freight-addon-pack)
@@ -100,7 +90,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: Various cabooses, box car, hopper, autotrack and Husky
 * Texture Variants: Support Unknown
-* Tags: North American Stock, USA Stock, Freight Stock, Modern Era
+* Tags: North American Stock, USA Stock, Freight Stock, No Locomotives
 
 
 [IR American Passenger Addon Pack](https://minecraft.curseforge.com/projects/ir-american-passenger-addon-pack)
@@ -110,7 +100,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: TBA
 * Contains: TBA
 * Texture Variants: Support TBA
-* Tags: North American Stock, USA Stock, Passenger Stock, Modern Era
+* Tags: North American Stock, USA Stock, Passenger Stock, No Locomotives
 
 
 [IR American Steam Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-american-steam-loco-addon-pack)
@@ -119,7 +109,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: Baldwin Decapod, BO P7, Challenger, J1A Texas, J-Class, PS4 Class, S2 Berkhire, T1, VT 440, and FEF-3 with Auxiliary tender
 * Texture Variants: Support Unknown
-* Tags: North American Stock, USA Stock, Popular Favorites, Golden Age Era
+* Tags: North American Stock, USA Stock, Popular Favorites, Steam Locomotives
 
 
 [IR Aussie Diesel Addon Pack](https://minecraft.curseforge.com/projects/ir-aussie-diesel-addon-pack)
@@ -128,7 +118,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: NSW GR 900
 * Texture Variants: Support Unknown
-* Tags: Oceania Stock, Australian Stock, Modern Era
+* Tags: Oceania Stock, Australian Stock, Diesel Locomotives
 
 
 [IR British Freight Addon Pack](https://minecraft.curseforge.com/projects/ir-british-freight-addon-pack)
@@ -137,7 +127,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: 10 Ton 6 Plank, 13 Ton 5 Plank, and 6 Ton Fish Wagon
 * Texture Variants: Support Unknown
-* Tags: European Stock, British Stock, Pre-Golden Age Era
+* Tags: European Stock, British Stock, No Locomotives
 
 
 [IR British Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-british-loco-addon-pack)
@@ -146,7 +136,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: Steam Locos: Class N2 & GWR King
 * Texture Variants: Not Supported
-* Tags: European Stock, British Stock, Golden Age Era
+* Tags: European Stock, British Stock, Steam Locomotives
 
 
 [IR Custom Diesel Addon Pack](https://minecraft.curseforge.com/projects/ir-custom-diesel-addon-pack)
@@ -155,7 +145,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: GE EMD SD44C 9
 * Texture Variants: Support Unknown
-* Tags: North American Stock, USA Stock, Modern Era
+* Tags: North American Stock, USA Stock, Diesel Locomotives
 
 
 [ir-heavy-industrial-resourcepack](https://minecraft.curseforge.com/projects/ir-heavy-industrial-resourcepack)
@@ -164,7 +154,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard, Narrow
 * Contains: Steam and diesel locomotives, freight stock, and minecart
 * Texture Variants: Supported
-* Tags: North American Stock, European Stock, USA Stock, British Stock, Golden Age Era, Modern Era
+* Tags: North American Stock, European Stock, USA Stock, British Stock, Golden Age Era, Steam Locomotives, Diesel Locomotives
 
 [IR Japanese Locomotive & Rolling Stock Addon](https://minecraft.curseforge.com/projects/japanese-loco-rolling-stock-for-immersive)
 * Description: Adds Japanese locomotives and stock. From the land of sushi.
@@ -172,7 +162,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: "Tokyo 2000 Series"
 * Texture Variants: Support Unknown
-* Tags: Asian Stock, Japanese Stock, Passenger Stock, Modern Era, Custom Sounds
+* Tags: Asian Stock, Japanese Stock, Passenger Stock, Modern Era, Custom Sounds, Electric(Impl. As Diesel) Locomotives
 
 
 [IR Live Steam Pack](https://minecraft.curseforge.com/projects/ir-live-steam-pack)
@@ -181,7 +171,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: 15 inch, 7.5 inch, and 3.5 inch; these are added by this pack
 * Contains: Steam locos and passenger cars
 * Texture Variants: Support Unknown
-* Tags: North American Stock, USA Stock, Just for Fun, Golden Age Era
+* Tags: North American Stock, USA Stock, Just for Fun, Steam Locomotives
 
 
 [IR Theme Park Pack ](https://minecraft.curseforge.com/projects/ir-theme-park-pack)
@@ -190,7 +180,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Minecraft
 * Contain: Chance Rides C.P. Huntington, C.P. Huntington riding cars
 * Texture Variants: Supported
-* Tags: North American Stock, USA Stock, Just for Fun, Pre-Golden Age Era
+* Tags: North American Stock, USA Stock, Just for Fun, Steam Locomotives
 
 
 [Narrow Industrial](https://minecraft.curseforge.com/projects/narrow-industrial-for-immersive-railroading)
@@ -199,7 +189,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Minecraft
 * Contains: British Steam Kerr Stuart Skylark and Wren, a flatcar with & w/o crates, a 4 plank wagon, and a brake van
 * Texture Variants: Supported
-* Tags: European Stock, British Stock, Freight Stock, Pre-Golden Age Era
+* Tags: European Stock, British Stock, Freight Stock, Steam Locomotives
 
 
 [Shannon (or is it Jane?) for Immersive Railroad](https://minecraft.curseforge.com/projects/shannon-or-is-it-jane-for-immersive-railroading)
@@ -208,7 +198,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: 1 British Steam Loco(various liveries[Plain Black, George England Blue, Caledonian Blue, Wantage Green and Wantage Red])
 * Texture Variants: Supported
-* Tags: European Stock, British Stock, Pre-Golden Age Era
+* Tags: European Stock, British Stock, Steam Locomotives
 
 [Small Gauge Goodies for Immersive Railroading](https://minecraft.curseforge.com/projects/small-gauge-goodies-for-immersive-railroading)
 * Description: Big locomotives and trains are all well and good, but most of the time in minecraft, smaller railways are needed. This pack aims to support smaller railways, especially useful for survival.
@@ -216,7 +206,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Narrow, Minecraft
 * Contains: Steam locomotive, Freight cars
 * Texture Variants: Support Unknown
-* Tags: European Stock, German(?) Stock, Pre-Golden Age Era
+* Tags: European Stock, German(?) Stock, Steam Locomotives
 
 
 [Speeder and Speeder Cart Resource Pack - IR](https://minecraft.curseforge.com/projects/speeder-and-speeder-cart-resource-pack-ir)
@@ -226,7 +216,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: Speeder and cart
 * Texture Variants: Support Unknown
-* Tags: Fictional Stock, Passenger Stock, Fictional Era
+* Tags: Fictional Stock, Passenger Stock
 
 
 [Sydney Trains pack - IR](https://minecraft.curseforge.com/projects/sydney-trains-pack-ir)
@@ -235,7 +225,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Standard
 * Contains: 'Electric'(overhead catenary) EMUs from Sydney & New South Wales
 * Texture Variants: Support Unknown
-* Tags: Oceania Stock, Australian Stock, Passenger Stock, Modern Era
+* Tags: Oceania Stock, Australian Stock, Passenger Stock, Electric(Impl. As Diesel) Locomotives
 
 
 [Sante Fe Railroad Pack - IR](https://minecraft.curseforge.com/projects/santa-fe-railroad-pack-ir)
@@ -247,5 +237,5 @@ Many users have made resource packs of rolling stock and engines. This list is (
   - Freight (baggage): Budd Baggage car - Amtrak Phase 1, Budd Baggage car - Santa Fe, Budd Baggage car - Vault-tec
   - Passenger: Budd Daycoach - Amtrak Phase 1, Budd Daycoach - Santa Fe, Budd Daycoach - Vault-tec, Budd Daycoach - Union Pacific, Budd Daycoach - Southern Pacific Daylight, Budd Daycoach - New York Central, NSW F Set trailer car, NSW S Set trailer car
 * Texture Variants: Support Unknown
-* Tags: North American Stock, Oceania Stock, USA Stock, Australian Stock, Passenger Stock, Freight Stock, Modern Era
+* Tags: North American Stock, Oceania Stock, USA Stock, Australian Stock, Passenger Stock, Freight Stock, Electric(Impl. As Diesel) Locomotives
 
