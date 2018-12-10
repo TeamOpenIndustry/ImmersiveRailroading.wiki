@@ -50,10 +50,10 @@ Many users have made resource packs of rolling stock and engines. This list is (
 
 
 [D&RGW Narrow Gauge Pack - IR](https://minecraft.curseforge.com/projects/d-rgw-narrow-gauge-pack-ir)
-* Description: Adds Real stock from the Denver & Rio Grande West Railroad.
+* Description: Adds Real stock from the Denver & Rio Grande Western Railroad.
 * Author: (Discord) Thomas4peyton#0225 [Thomas4peyton](https://minecraft.curseforge.com/members/Thomas4peyton)
 * Gauge: Narrow
-* Contains: Steam locomotives, rolling stock, and MOW equipment for the D&RGW. Aprox 1901-1951
+* Contains: Steam locomotives, rolling stock, and MOW equipment for the D&RGW. Aprox 1880-1968
 * Texture Variants: Support Unknown
 * Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Freight Stock, Maintenance of Way Stock, Golden Age Era
 
