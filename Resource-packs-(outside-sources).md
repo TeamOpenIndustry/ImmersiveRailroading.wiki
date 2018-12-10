@@ -192,6 +192,18 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Tags: European Stock, British Stock, Freight Stock, Steam Locomotives
 
 
+[Sante Fe Railroad Pack - IR](https://minecraft.curseforge.com/projects/santa-fe-railroad-pack-ir)
+* Description: This Resoucepack focuses around the once mighty Santa Fe, however it will feature other Railroads from the era! Eventually it will also Feature Santa Fe freight (Mostly Santa Fe freight only). It will also feature some Australian Stuff as well.
+* Author: (Discord) Lachie1770#7396 [Lachie1770](https://minecraft.curseforge.com/members/Lachie1770)
+* Gauge: Standard
+* Contains:
+  - Locos: NSW F Set, NSW S Set
+  - Freight (baggage): Budd Baggage car - Amtrak Phase 1, Budd Baggage car - Santa Fe, Budd Baggage car - Vault-tec
+  - Passenger: Budd Daycoach - Amtrak Phase 1, Budd Daycoach - Santa Fe, Budd Daycoach - Vault-tec, Budd Daycoach - Union Pacific, Budd Daycoach - Southern Pacific Daylight, Budd Daycoach - New York Central, NSW F Set trailer car, NSW S Set trailer car
+* Texture Variants: Support Unknown
+* Tags: North American Stock, Oceania Stock, USA Stock, Australian Stock, Passenger Stock, Freight Stock, Electric(Impl. As Diesel) Locomotives
+
+
 [Shannon (or is it Jane?) for Immersive Railroad](https://minecraft.curseforge.com/projects/shannon-or-is-it-jane-for-immersive-railroading)
 * Description: Adds Wantage Tramway Jane aka Sandy and Potton Railway's 'Shannon'.
 * Author: (Discord) Dank_London#7770 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
@@ -226,16 +238,4 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Contains: 'Electric'(overhead catenary) EMUs from Sydney & New South Wales
 * Texture Variants: Support Unknown
 * Tags: Oceania Stock, Australian Stock, Passenger Stock, Electric(Impl. As Diesel) Locomotives
-
-
-[Sante Fe Railroad Pack - IR](https://minecraft.curseforge.com/projects/santa-fe-railroad-pack-ir)
-* Description: This Resoucepack focuses around the once mighty Santa Fe, however it will feature other Railroads from the era! Eventually it will also Feature Santa Fe freight (Mostly Santa Fe freight only). It will also feature some Australian Stuff as well.
-* Author: (Discord) Lachie1770#7396 [Lachie1770](https://minecraft.curseforge.com/members/Lachie1770)
-* Gauge: Standard
-* Contains:
-  - Locos: NSW F Set, NSW S Set
-  - Freight (baggage): Budd Baggage car - Amtrak Phase 1, Budd Baggage car - Santa Fe, Budd Baggage car - Vault-tec
-  - Passenger: Budd Daycoach - Amtrak Phase 1, Budd Daycoach - Santa Fe, Budd Daycoach - Vault-tec, Budd Daycoach - Union Pacific, Budd Daycoach - Southern Pacific Daylight, Budd Daycoach - New York Central, NSW F Set trailer car, NSW S Set trailer car
-* Texture Variants: Support Unknown
-* Tags: North American Stock, Oceania Stock, USA Stock, Australian Stock, Passenger Stock, Freight Stock, Electric(Impl. As Diesel) Locomotives
 
