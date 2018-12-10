@@ -206,7 +206,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Description: Adds Wantage Tramway Jane aka Sandy and Potton Railway's 'Shannon'.
 * Author: (Discord) Dank_London#7770 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
 * Gauge: Standard
-* Contains: 1 British Steam Loco(various liveries[George England blue, plain black])
+* Contains: 1 British Steam Loco(various liveries[Plain Black, George England Blue, Caledonian Blue, Wantage Green and Wantage Red])
 * Texture Variants: Supported
 * Tags: European Stock, British Stock, Pre-Golden Age Era
 
