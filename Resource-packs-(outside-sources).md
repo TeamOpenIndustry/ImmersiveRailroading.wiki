@@ -159,7 +159,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 [IR Japanese Locomotive & Rolling Stock Addon](https://minecraft.curseforge.com/projects/japanese-loco-rolling-stock-for-immersive)
 * Description: Adds Japanese locomotives and stock. From the land of sushi.
 * Author: (Discord) Thelegend5550#2092 
-* Gauge: Standard
+* Gauge: Cape
 * Contains: "Tokyo 2000 Series"
 * Texture Variants: Support Unknown
 * Tags: Asian Stock, Japanese Stock, Passenger Stock, Modern Era, Custom Sounds, Electric(Impl. As Diesel) Locomotives
@@ -218,7 +218,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Narrow, Minecraft
 * Contains: Steam locomotive, Freight cars
 * Texture Variants: Support Unknown
-* Tags: European Stock, German(?) Stock, Steam Locomotives
+* Tags: European Stock, Hungarian Stock, Romanian Stock, Steam Locomotives
 
 
 [Speeder and Speeder Cart Resource Pack - IR](https://minecraft.curseforge.com/projects/speeder-and-speeder-cart-resource-pack-ir)
