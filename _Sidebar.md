@@ -23,4 +23,4 @@
 ## Info
 ### [Performance](https://github.com/cam72cam/ImmersiveRailroading/wiki/Rolling-stock-performance)
 ### [Resource Packs](https://github.com/cam72cam/ImmersiveRailroading/wiki/Resource-packs-(outside-sources))
-### [Customizing IR](https://github.com/cam72cam/ImmersiveRailroading/wiki/Track-Blueprint)
+### [Customizing IR](https://github.com/cam72cam/ImmersiveRailroading/wiki/Customizing-IR)
