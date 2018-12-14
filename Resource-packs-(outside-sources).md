@@ -112,6 +112,12 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Tags: North American Stock, USA Stock, Popular Favorites, Steam Locomotives
 
 
+[International Narrow Gauge 2ft Pack](https://minecraft.curseforge.com/projects/international-narrow-gauge-2ft-pack)
+* Decription: Narrow gauge engine (freight cars coming)
+* Author: (Discord) Thelegend5550#2092 
+* Gauge: 2 foot
+* Contains: 7 Ton Decauville
+
 [IR Aussie Diesel Addon Pack](https://minecraft.curseforge.com/projects/ir-aussie-diesel-addon-pack)
 * Description: Adds Australian diesel locomotives.
 * Author: (Discord) Thelegend5550#2092 
