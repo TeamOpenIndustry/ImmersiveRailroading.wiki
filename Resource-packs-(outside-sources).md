@@ -117,6 +117,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Author: (Discord) Thelegend5550#2092 
 * Gauge: 2 foot
 * Contains: 7 Ton Decauville
+* Tags: European Stock, French Stock
 
 [IR Aussie Diesel Addon Pack](https://minecraft.curseforge.com/projects/ir-aussie-diesel-addon-pack)
 * Description: Adds Australian diesel locomotives.
