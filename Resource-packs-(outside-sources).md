@@ -111,6 +111,10 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Support Unknown
 * Tags: North American Stock, USA Stock, Popular Favorites, Steam Locomotives
 
+[IR Custom Steam Loco Addon-Pack](https://minecraft.curseforge.com/projects/ir-custom-steam-loco-addon-pack)
+* Description:  Custom Mainline 0-4-0 with Mainline Tender
+* Author: (Discord) Thelegend5550#2092
+
 
 [International Narrow Gauge 2ft Pack](https://minecraft.curseforge.com/projects/international-narrow-gauge-2ft-pack)
 * Decription: Narrow gauge engine (freight cars coming)
