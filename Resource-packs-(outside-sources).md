@@ -250,3 +250,12 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Support Unknown
 * Tags: Oceania Stock, Australian Stock, Passenger Stock, Electric(Impl. As Diesel) Locomotives
 
+[Titfield Thunderbolt Pack](https://minecraft.curseforge.com/projects/titfield-thunderbolt-pack-ir)
+* Description: The Titfield Thunderbolt is an Ealing comedy movie made in 1953 which takes place in the south-western part of England. A Vicker of the village of Titfield is trying to save it's Branch line from being closed by British railways.
+* Author: [ZoraSlade](https://minecraft.curseforge.com/members/ZoraSlade)
+* Gauge: Standard
+* Contains: 2 engines(GWR 14XX CLASS #1401, LMR #57 "LION" as "THUNDERBOLT") , 2 passenger cars, 1 caboose/brake van
+* Texture Variants: Support Unknown
+* Tags: Movie, European Stock, British Stock, Steam Locomotives
+
+
