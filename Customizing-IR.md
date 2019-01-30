@@ -10,4 +10,4 @@ IR has a large number of config options, the following are just some highlights.
 ## External Means
 Using CraftTweaker, or similar, you can modify IR even further.
 * Blocks can be added to "irTie" in the OreDictionary. This allows blocks other than Treated Wood(or regular planks if Immersive Engineering is not installed) to be consumed as ties when placing track.
-* Blocks can be added to "railbed" in the OreDictionary. This will add the block to the list of railbeds in the [track blueprint](Track-Blueprint).
+* Blocks can be added to "railBed" in the OreDictionary. This will add the block to the list of railbeds in the [track blueprint](Track-Blueprint).
