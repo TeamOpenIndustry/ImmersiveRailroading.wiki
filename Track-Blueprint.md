@@ -14,7 +14,7 @@ With the blueprint in hand, right-click in midair to change its settings. Right-
 
 ### Type:
 
-This setting determines what shape your track will take.  Current options are Straight, Crossing, Slope, Turn, and Switch.
+This setting determines what shape your track will take.  Current options are Straight, Crossing(obsolete as of version 1.5.0), Slope, Turn(obsolete as of version 1.5.0), Switch, Turntable, and Custom Curve.
 
 ### Length:
 
@@ -49,6 +49,10 @@ This setting determines how the track should be locked to the rail bed.
 ### Gauge:
 
 This setting determines what gauge the track should be built at
+
+### Grade Crossing:
+
+Extends the railbed out to the sides, to have the appearance of a level crossing; such as those used at intersections of roads and railroads tracks in real life.
 
 ### Place Blueprint:
 
