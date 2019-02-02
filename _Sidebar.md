@@ -6,7 +6,7 @@
 ## Crafting
 ### [Blueprint Book](Blueprint-Book)
 ### [Track Blueprint](Track-Blueprint)
-### [Golden spike](Golden-Spike)
+### [Golden Spike](Golden-Spike)
 ### [Large Wrench](Large-Wrench)
 ### [Coupling Hook](Coupling-Hook)
 ### [Conductor's Whistle](Conductor-Whistle)
