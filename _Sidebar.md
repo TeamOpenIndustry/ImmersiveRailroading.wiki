@@ -1,7 +1,7 @@
 # [Home](https://github.com/cam72cam/ImmersiveRailroading/wiki)
 ## Guides
 ### [Getting Started](Getting-Started)
-### [Custom Curves](Custom-Curves-(Flex-track))
+### [Custom Curves](Custom-Curves)
 ### [Open Computers](Open-Computers)
 ## Crafting
 ### [Blueprint Book](Blueprint-Book)
