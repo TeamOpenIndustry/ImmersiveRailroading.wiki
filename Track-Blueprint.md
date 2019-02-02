@@ -16,7 +16,7 @@ With the blueprint in hand, right-click in midair to change its settings. Right-
 
 This setting determines what shape your track will take. Current options are Straight, Slope, Turn, Switch, Crossing, Turntable, and Custom Curve.
 
-NOTE: The Crossing and Turn types are obsolete as of version 1.5.0. Tracks can now cross other tracks of any gauge and at any angle. The new Custom Curve type, which is far less finicky, more flexible, and much easier to use, have rendered Turns completely useless. Crossing and Turn remain in the mod purely for backwards compatibility. See [Custom Curves](Custom-Curves) for more info on them.
+NOTE: The Crossing and Turn types are obsolete as of version 1.5.0. Tracks can now cross other tracks of any gauge and at any angle. The new Custom Curve type, which is far less finicky, more flexible, and much easier to use, has rendered Turn completely useless. Crossing and Turn remain in the mod purely for backwards compatibility. See [Custom Curves](Custom-Curves) for more info on them.
 
 ### Length:
 
