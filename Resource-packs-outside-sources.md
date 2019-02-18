@@ -28,6 +28,14 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Support Unknown
 * Tags: European Stock, Czech Stock, Passenger Stock, Baggage Stock, Diesel Locomotives
 
+[chris-collection-of-german-stuff](https://minecraft.curseforge.com/projects/chris-collection-of-german-stuff)
+* Description: German locomotives and rolling stock
+* Author: (Discord) @Chris!#7957 [sanvt](https://minecraft.curseforge.com/members/sanvt)
+* Gauge: Standard
+* Contains:  BR 112,114,143 Bxf 796 "X-Wagen", Bx 794  BR 194/E94
+* Texture Variants: Supported
+* Tags: European Stock, German Stock, Freight Stock, Electric Locomotives
+
 
 [CL08 Resource Pack](https://drive.google.com/drive/folders/12bt6lddLJ4ym64dxI-nGlYVR5NQ8Rj7x)
 * Warning: Merged into Heavy Industrial; No longer updated.
