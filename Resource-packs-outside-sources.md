@@ -73,6 +73,14 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Not Supported
 * Tags: European Stock, British Stock, No Locomotives
 
+[Huge Gauge Goodies for immersive railroading](https://minecraft.curseforge.com/projects/huge-gauge-goodies-for-immersive-railroading)
+* Description: Gigantic WarHammer 40K(tm) inspired cars
+* Author: [Elretha](https://minecraft.curseforge.com/members/Elretha)
+* Gauge: 5 Meter (custom)
+* Contains: Diesel & Steam locomotive, Freight cars, Passenger cars
+* Texture Variants: Not Supported
+* Tags: Fantasy Stock,  Diesel Locomotives, Steam Locomotives, Passenger Stock, Freight Stock
+
 
 [Immersive Railroading Legacy](https://minecraft.curseforge.com/projects/immersive-railroading-legacy)
 * Description: With the advent of Immersive Railroading 1.0, a few of the older style models have been retired.  If you still wish to use them, I have uploaded this resource pack.
