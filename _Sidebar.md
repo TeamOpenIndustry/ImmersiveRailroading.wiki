@@ -24,5 +24,5 @@
 ### [Speed Retarder](Augment-Speed-Retarder)
 ## Info
 ### [Performance](Rolling-stock-performance)
-### [Resource Packs](Resource-packs-(outside-sources))
+### [Resource Packs](Resource-packs-outside-sources)
 ### [Customizing IR](Customizing-IR)
