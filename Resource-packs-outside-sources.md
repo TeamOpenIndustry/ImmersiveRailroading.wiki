@@ -73,6 +73,15 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Not Supported
 * Tags: European Stock, British Stock, No Locomotives
 
+[Hunslet "Austerity" 0-6-0ST](https://minecraft.curseforge.com/projects/hunslet-austerity-0-6-0st)
+* Description: British WWII shunting engine in multiple liveries/colors
+* Author (discord) @Dank_London#6132 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
+* Gauge: Standard
+* Contains; British Locomotive
+* Texture variants: Yes
+* Tags: European Stock, British Stock, Steam Locomotives
+
+
 [Huge Gauge Goodies for immersive railroading](https://minecraft.curseforge.com/projects/huge-gauge-goodies-for-immersive-railroading)
 * Description: Gigantic WarHammer 40K(tm) inspired cars
 * Author: [Elretha](https://minecraft.curseforge.com/members/Elretha)
