@@ -19,6 +19,14 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Support Unknown
 * Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Diesel Locomotives
 
+[BlackThorne Empire Vehicles](https://minecraft.curseforge.com/projects/blackthorne-empire-vehicles)
+* Description: adds MTS Vehicles and IR  cars
+* NOTE: if you want to use it as a resource pack without MTS, then change the .jar to .zip
+* Author: (Discord) Dr_prof_Luigi#3102
+* Gauge: Standard
+* Contains: Diesel Locomotives, Subway cars, Trams, Freight Cars,  Passdenger cars
+* Texture Variants: Yes
+* Tags: Passenger Stock, Freight Stock, Trams, Subways
 
 [CD Pack for IR](https://minecraft.curseforge.com/projects/cd-pack-for-ir)
 * Description: This little resourcepack adds a variety of Czech passenger cars and locomotives
