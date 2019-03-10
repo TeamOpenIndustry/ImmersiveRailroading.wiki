@@ -217,6 +217,13 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Support Unknown
 * Tags: North American Stock, USA Stock, Just for Fun, Steam Locomotives
 
+[IR Polar Express](https://minecraft.curseforge.com/projects/ir-polar-express-pack)
+*Description: a reecration of the train from WarerBros Polar Express
+* Author: DarkRaider#4347
+* Gauge: Standard
+* Contains: Tender, passenger cars
+* Texture Variants: No
+* Tags: Fictional Stock, Passenger Stock
 
 [IR Theme Park Pack ](https://minecraft.curseforge.com/projects/ir-theme-park-pack)
 * Description: This resource pack aims to bring something a bit different to IR, trains that are intended for Theme Parks!
