@@ -26,3 +26,4 @@
 ### [Performance](Rolling-stock-performance)
 ### [Resource Packs](Resource-packs-outside-sources)
 ### [Customizing IR](Customizing-IR)
+### [Known Conflicts](Known-Conflicts)
