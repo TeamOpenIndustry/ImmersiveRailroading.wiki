@@ -31,7 +31,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 [Boco's NG Pack](https://minecraft.curseforge.com/projects/ng-brass-mallet-for-immersive-railroading(
 * Description: adds Mallet, Jimbob, Snowplow, Westin
 * Author: (Discord) (TheKnowItAll5)#8085  [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
-*Gauge: Standard?
+*Gauge: Narrow
 * Contains: Steam Locomotives, MOW cars
 * Texture Variants: Yes
 * Tags: MOW Stock
