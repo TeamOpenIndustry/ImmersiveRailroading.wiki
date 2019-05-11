@@ -206,9 +206,9 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Description: Heavy freight engines and cars, misc other cars.
 * Author: (Discord) Adam R. K.™#5871 [Angelimar](https://minecraft.curseforge.com/members/Angelimar)
 * Gauge: Standard, Narrow
-* Contains: Steam and diesel locomotives, freight stock, and minecart
+* Contains: Steam and diesel locomotives, freight stock, minecart, track
 * Texture Variants: Supported
-* Tags: North American Stock, European Stock, USA Stock, British Stock, Golden Age Era, Steam Locomotives, Diesel Locomotives
+* Tags: North American Stock, European Stock, USA Stock, British Stock, Golden Age Era, Steam Locomotives, Diesel Locomotives, track
 
 [IR Japanese Locomotive & Rolling Stock Addon](https://minecraft.curseforge.com/projects/japanese-loco-rolling-stock-for-immersive)
 * Description: Adds Japanese locomotives and stock. From the land of sushi.
