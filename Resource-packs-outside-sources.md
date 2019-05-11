@@ -28,7 +28,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Yes
 * Tags: Passenger Stock, Freight Stock, Trams, Subways
 
-[Boco's NG Pack](https://minecraft.curseforge.com/projects/ng-brass-mallet-for-immersive-railroading(
+[Boco's NG Pack](https://minecraft.curseforge.com/projects/ng-brass-mallet-for-immersive-railroading)
 * Description: adds Mallet, Jimbob, Snowplow, Westin
 * Author: (Discord) (TheKnowItAll5)#8085  [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
 *Gauge: Narrow
@@ -252,13 +252,8 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Supported
 * Tags: European Stock, British Stock, Freight Stock, Steam Locomotives
 
-[NG Brass Mallet For Immersive Railroading](https://minecraft.curseforge.com/projects/ng-brass-mallet-for-immersive-railroading)
-* Description: Narrow gauge mallet in 2 liveries
-* Author: (Discord) @BoCoProductions (TheKnowItAll5)#8085   [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
-* Gauge: Narrow
-Contains: Mallet engine
-* Texture Variants: Yes
-* Tags: North American Stock, USA Stock, Steam Locomotives
+[NG Brass Mallet For Immersive Railroading]
+* Note: Merged into Boco's NG Pack
 
 [Sante Fe Railroad Pack - IR](https://minecraft.curseforge.com/projects/santa-fe-railroad-pack-ir)
 * Description: This Resoucepack focuses around the once mighty Santa Fe, however it will feature other Railroads from the era! Eventually it will also Feature Santa Fe freight (Mostly Santa Fe freight only). It will also feature some Australian Stuff as well.
