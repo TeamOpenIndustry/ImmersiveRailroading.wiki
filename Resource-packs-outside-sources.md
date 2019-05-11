@@ -310,7 +310,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Support Unknown
 * Tags: Movie, European Stock, British Stock, Steam Locomotives
 
-[USA Standard Track for Immersive Railroading]
+[USA Standard Track for Immersive Railroading](https://minecraft.curseforge.com/projects/usa-standard-track-for-immersive-railroading)
 * Description: Adds 22+ track variants
 * Author: Kriegfox#7406  [Kriegfox](https://minecraft.curseforge.com/members/Kriegfox)
 * Gauge: ?
