@@ -22,6 +22,8 @@
 ### [Item Loader/Unloader](Augment-Item)
 ### [Fluid Loader/Unloader](Augment-Fluid)
 ### [Speed Retarder](Augment-Speed-Retarder)
+## Automation
+### [Train Radio-Control Card](OpenComputers-Train-Radio-Control-Card)
 ## Info
 ### [Performance](Rolling-stock-performance)
 ### [Resource Packs](Resource-packs-outside-sources)
