@@ -124,12 +124,12 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Tags: North American Stock, USA Stock, Diesel Locomotives
 
 [IR American Raolroad Construction Pack](https://minecraft.curseforge.com/projects/ir-american-railroad-construction-pack)
-* Description: High Polygon American-style track
+* Description: High Polygon American-style track and Bridges
 * Author: Thelegend550#2092
 * Guage: Standard
-* Contains: Track
+* Contains: Track and bridges
 * Texture Variants: yes?
-* Tags: North American Track, Track
+* Tags: North American Track, Track, Bridges
 
 
 [IR American Diesel Loco Addon Pack](https://minecraft.curseforge.com/projects/ir-american-diesel-loco-addon-pack)
