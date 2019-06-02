@@ -260,7 +260,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 [Monorails](https://www.dropbox.com/s/5fqzr5kjlom5eok/monorail.zip?dl=0)
 * Description:Suspension Monorails in different liveries. More soon(tm)
 * Author: (Discord) Xyvoracle#4245
-* Gauge: Custom
+* Gauge: Custom (standard gauge with a 'down' modfier)
 * Contains: Monorail
 
 [Narrow Industrial](https://minecraft.curseforge.com/projects/narrow-industrial-for-immersive-railroading)
