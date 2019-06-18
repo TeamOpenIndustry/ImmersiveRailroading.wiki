@@ -11,7 +11,6 @@ Many users have made resource packs of rolling stock and engines. This list is (
 
 
 [Amtrak+](https://minecraft.curseforge.com/projects/amtrak-plus)
-* Warning: Old name is Superliners + More
 * Description: At last, modern North American passenger stock is realized in Minecraft. This pack aims to add modern standard-gauge stock
 * Author: (Discord) DarkRaider#4347 [DarkRaider_km00700](https://minecraft.curseforge.com/members/DarkRaider_km00700)
 * Gauge: Standard
@@ -75,7 +74,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 
 [DarkRaider's Monorails](https://minecraft.curseforge.com/projects/darkraiders-monorails)
 * Description: Mark VI monorails, ala Walt Disney World(TM) / Bombardier
-* Author: DarkRaider#4347
+* Author: DarkRaider#4347 [DarkRaider_km00700](https://minecraft.curseforge.com/members/darkraidersmedia)
 * Gauge: Custom
 * Contains: Cab, Coaches, Diaphrams, Track
 * Tags: North American Stock, USA Stock, Passenger Stock
