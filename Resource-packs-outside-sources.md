@@ -74,7 +74,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Tags: North American Stock, USA Stock, Passenger Stock, Baggage Stock, Freight Stock, Maintenance of Way Stock, Steam Locomotives
 
 [DarkRaider's Monorails](https://minecraft.curseforge.com/projects/darkraiders-monorails)
-* Description: Mark VI monorails, ala Walt Disney World(TM) / Bombardie
+* Description: Mark VI monorails, ala Walt Disney World(TM) / Bombardier
 * Author: DarkRaider#4347
 * Gauge: Custom
 * Contains: Cab, Coaches, Diaphrams, Track
