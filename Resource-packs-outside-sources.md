@@ -76,7 +76,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Description: Mark VI monorails, ala Walt Disney World(TM) / Bombardier
 * Author: DarkRaider#4347 [DarkRaider_km00700](https://minecraft.curseforge.com/members/darkraidersmedia)
 * Gauge: Custom
-* Contains: Cab, Coaches, Diaphrams, Track
+* Contains: Cab, Coaches, Diaphragms, Track
 * Tags: North American Stock, USA Stock, Passenger Stock
 
 [friedrichlps-modern-stock-immersiverailroding](https://minecraft.curseforge.com/projects/friedrichlps-modern-stock-immersiverailroding)
@@ -122,7 +122,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Not Supported
 * Tags: North American Stock, USA Stock, Diesel Locomotives
 
-[IR American Raolroad Construction Pack](https://minecraft.curseforge.com/projects/ir-american-railroad-construction-pack)
+[IR American Railroad Construction Pack](https://minecraft.curseforge.com/projects/ir-american-railroad-construction-pack)
 * Description: High Polygon American-style track and Bridges
 * Author: Thelegend550#2092
 * Guage: Standard
@@ -241,7 +241,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Tags: North American Stock, USA Stock, Just for Fun, Steam Locomotives
 
 [IR Polar Express](https://minecraft.curseforge.com/projects/ir-polar-express-pack)
-*Description: a reecration of the train from WarerBros Polar Express
+*Description: a recreation of the train from WarnerBros Polar Express
 * Author: DarkRaider#4347
 * Gauge: Standard
 * Contains: Tender, passenger cars
