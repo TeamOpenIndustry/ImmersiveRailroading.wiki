@@ -262,6 +262,13 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: Custom (standard gauge with a 'down' modfier)
 * Contains: Monorail
 
+[MPT-4](https://www.curseforge.com/minecraft/texture-packs/mpt-4-russians-railways)
+* Description: MPT-4 Russian internal combusion railcard/locomotive (w/ crane)
+* Author: ipv2007#4540
+* Gauge: Standard
+* Contains: engine
+* Tags: Russian Engine, MOW ?
+
 [Narrow Industrial](https://minecraft.curseforge.com/projects/narrow-industrial-for-immersive-railroading)
 * Description: Minecraft Gauge industrial trains for Immersive Railroading.
 * Author: (Discord) Dank_London#7770 [Dank_London](https://minecraft.curseforge.com/members/Dank_London)
