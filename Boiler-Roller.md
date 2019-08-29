@@ -5,5 +5,5 @@ It is built from:
 *  4 x Heavy Engineering Block
 *  8 x Light Engineering Block
 
-![](https://i.imgur.com/nntJL0x.png)
+![](https://i.imgur.com/wC1UG96.png)
 To operate, the machine needs RF/IF power, which is input through the orange-yellow colored block on the left front of the machine. The roller creates the appropriate part automatically - just have a boilerplate in hand and right-click the machine. After a few moments, the flat plate will be rolled - right-click the machine with an empty hand to pick it up.
