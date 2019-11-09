@@ -2,7 +2,7 @@
 Firstly, a diesel locomotive needs fuel. If you have [Immersive Engineering](https://www.curseforge.com/minecraft/mc-mods/immersive-engineering) installed, you can use Ethanol and BioDiesel. If you have Immersive Petroleum installed as well, diesel fuel works too. Furthermore, most mods that add fluid containers for "kerosene", "gasoline", or "oil" will work too.
 
 If you don't have any of these mods installed, you can add minecraft lava as a fuel. To do this, navigate to your minecraft profile directory. (Easiest way is to open the resource packs menu, click "Open Resource Pack Folder", then navigate up one directory) Inside the profile directory, is a folder called config; open this. Inside here is a file called "immersiverailroading.cfg" Edit this with a text editor. Find a part of the config that looks like this:
-![](https://imgur.com/DRhyheg)
+![](https://i.imgur.com/DRhyheg.png?1)
 Add a line that says: "I:lava=200" Save the file and restart MC.
 
 ## CONTROLS
