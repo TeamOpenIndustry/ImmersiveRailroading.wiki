@@ -5,7 +5,7 @@ If you don't have any of these mods installed, you can add minecraft lava as a f
 
 ![](https://i.imgur.com/DRhyheg.png?1)
 
-Add a line that says: "I:lava=200" Save the file and restart MC.
+Add a line that says: "I:lava=200" then save the file and restart Minecraft.
 
 ## CONTROLS
 ![](https://i.imgur.com/U3RWJJn.png)
