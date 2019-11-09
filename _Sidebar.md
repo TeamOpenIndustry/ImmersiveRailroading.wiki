@@ -3,7 +3,7 @@
 ### [Getting Started](Getting-Started)
 ### [Custom Curves](Custom-Curves)
 ### [Open Computers](Open-Computers)
-### [Driving: Diesel](Driving:-Diesel-Locomotives)
+### [Driving: Diesel](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Driving:-Diesel-Locomotives)
 ### [Driving: Steam]()
 ## Crafting
 ### [Blueprint Book](Blueprint-Book)
