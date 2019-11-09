@@ -6,7 +6,7 @@ If you don't have any of these mods installed, you can add minecraft lava as a f
 Add a line that says: "I:lava=200" Save the file and restart MC.
 
 ## CONTROLS
-![](https://i.imgur.com/IiOCwS0.png)
+![](https://i.imgur.com/U3RWJJn.png)
 
 ## DRIVING
 Before driving the locomotive, you need to fuel it. while riding it, right-click and a window pops up. Put your fuel container in the left slot and you'll see the tank fill up. You can also load the fuel using a [Fluid Loader Augment.](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Augment-Fluid) Then, you need to turn it on using the On/Off control. Once it's running, the temperature will start rising, the throttle will be limited until it's warm, but trying to increase throttle will help it warm-up faster. Once the temperature is over 76°C, the loco should be able to start moving. Use the "Brakes Neutral" control to unlock the brakes. To avoid wheel-slip, gradually increase the throttle and let the loco accelerate. 
