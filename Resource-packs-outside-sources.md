@@ -27,6 +27,13 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Yes
 * Tags: Passenger Stock, Freight Stock, Trams, Subways
 
+[BoCo's 0-4-0](https://www.curseforge.com/minecraft/texture-packs/bocos-0-4-0)
+* Description: Great Northern #3704 0-4-0
+* Author: (Discord) (TheKnowItAll5)#8085  [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
+* Gauge: Standard
+* Contains: Great Northern #3704 0-4-0 steam (saddle-tank)switcher
+* Tags: Steam Locomotive
+
 [Boco's NG Pack](https://minecraft.curseforge.com/projects/ng-brass-mallet-for-immersive-railroading)
 * Description: adds Mallet, Jimbob, Snowplow, Westin
 * Author: (Discord) (TheKnowItAll5)#8085  [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
