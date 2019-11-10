@@ -34,6 +34,13 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Contains: Great Northern #3704 0-4-0 steam (saddle-tank)switcher
 * Tags: Steam Locomotive
 
+[BoCo's British Pack](https://www.curseforge.com/minecraft/texture-packs/bocos-british-pack)
+* Description: 2 british engines, and a collection of freight car types
+* Author: (Discord) (TheKnowItAll5)#8085  [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
+* Gauge: ?standard?
+* Contains: Fowler 4F (LMS Black), City Class 4-4-0 (City Of Truro in GWR Green),cattle wagon, tanker wagon, clay wagon, empty wagon(flatcar)
+* Tags: Steam Locomotive, British stock, Freight stock
+
 [Boco's NG Pack](https://minecraft.curseforge.com/projects/ng-brass-mallet-for-immersive-railroading)
 * Description: adds Mallet, Jimbob, Snowplow, Westin
 * Author: (Discord) (TheKnowItAll5)#8085  [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
@@ -45,7 +52,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 [BoCo's WW1 Pack](https://www.curseforge.com/minecraft/texture-packs/bocos-ww1-pack)
 * Description: WWI 'lend-lease' rail
 * Author: (Discord) (TheKnowItAll5)#8085  [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
-* Gauge: Standard?
+* Gauge: Minecraft
 * Contains: WW1 baldwin 2-6-0, boxcar, flatcar (w/ and w/o tarp), gondola (w/ and w/o tarp)
 * Tags: American Stock, European Stock, Freight cars, Steam Locomotive
 
