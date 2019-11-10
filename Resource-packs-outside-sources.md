@@ -30,12 +30,17 @@ Many users have made resource packs of rolling stock and engines. This list is (
 [Boco's NG Pack](https://minecraft.curseforge.com/projects/ng-brass-mallet-for-immersive-railroading)
 * Description: adds Mallet, Jimbob, Snowplow, Westin
 * Author: (Discord) (TheKnowItAll5)#8085  [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
-*Gauge: Narrow
+* Gauge: Narrow
 * Contains: Steam Locomotives, MOW cars
 * Texture Variants: Yes
 * Tags: MOW Stock
 
-
+[BoCo's WW1 Pack](https://www.curseforge.com/minecraft/texture-packs/bocos-ww1-pack)
+* Description: WWI 'lend-lease' rail
+* Author: (Discord) (TheKnowItAll5)#8085  [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
+* Gauge: Standard?
+* Contains: WW1 baldwin 2-6-0, boxcar, flatcar (w/ and w/o tarp), gondola (w/ and w/o tarp)
+* Tags: American Stock, European Stock, Freight cars, Steam Locomotive
 
 [CD Pack for IR](https://minecraft.curseforge.com/projects/cd-pack-for-ir)
 * Description: This little resourcepack adds a variety of Czech passenger cars and locomotives
