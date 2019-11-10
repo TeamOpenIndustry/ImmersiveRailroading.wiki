@@ -63,6 +63,13 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Supported
 * Tags: European Stock, British Stock, Freight Stock, Diesel Locomotives
 
+[DarkRaider's Modern Freight](https://www.curseforge.com/minecraft/texture-packs/darkraiders-freight)
+* Description: This pack aims to add modern US standard-gauge freight locomotives and cars for an Immersive Railroading system. 
+* Author: (Discord) DarkRaider#4347 [DarkRaider_km00700](https://minecraft.curseforge.com/members/DarkRaider_km00700)
+* Gauge: Standard
+* Contains GEVO ES44AC/ES44DC
+* Tags: American Stock, Diesel Locomotives
+
 
 [D&RGW Narrow Gauge Pack - IR](https://minecraft.curseforge.com/projects/d-rgw-narrow-gauge-pack-ir)
 * Description: Adds Real stock from the Denver & Rio Grande Western Railroad.
