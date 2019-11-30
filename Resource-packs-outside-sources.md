@@ -38,7 +38,7 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Description: 2 british engines, and a collection of freight car types
 * Author: (Discord) (TheKnowItAll5)#8085  [theknowitall5](https://minecraft.curseforge.com/members/theknowitall5)
 * Gauge: ?standard?
-* Contains: Fowler 4F (LMS Black), City Class 4-4-0 (City Of Truro in GWR Green),cattle wagon, tanker wagon, clay wagon, empty wagon(flatcar)
+* Contains: Fowler 4F (LMS Black), City Class 4-4-0 (City Of Truro in GWR Green),cattle wagon, tanker wagon, clay wagon, empty wagon(flatcar), Terrier
 * Tags: Steam Locomotive, British stock, Freight stock
 
 [Boco's NG Pack](https://minecraft.curseforge.com/projects/ng-brass-mallet-for-immersive-railroading)
@@ -102,16 +102,24 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Description: Mark VI monorails, ala Walt Disney World(TM) / Bombardier
 * Author: DarkRaider#4347 [DarkRaider_km00700](https://minecraft.curseforge.com/members/darkraidersmedia)
 * Gauge: Custom
-* Contains: Cab, Coaches, Diaphragms, Track
-* Tags: North American Stock, USA Stock, Passenger Stock
+* Contains: Cab, Coaches,Freight cars, Diaphragms, Track
+* Tags: North American Stock, USA Stock, Passenger Stock, Freight Stock
 
-[friedrichlps-modern-stock-immersiverailroding](https://minecraft.curseforge.com/projects/friedrichlps-modern-stock-immersiverailroding)
+[Friedrichlps-modern-stock-immersiverailroding](https://minecraft.curseforge.com/projects/friedrichlps-modern-stock-immersiverailroding)
 * Description: Adds some modern stock (mostly german). 
 * Author: (Discord) FriedrichLP#2220 [SirFred](https://minecraft.curseforge.com/members/SirFred)
 * Gauge: Standard
 * Contains: Diesel locomotives and various freight stock
 * Texture Variants: Supported
 * Tags: European Stock, German Stock, Freight Stock, Diesel Locomotives
+
+[Gibster's Locomotive Pack](https://www.curseforge.com/minecraft/texture-packs/gibsters-locomotive-pack(
+* Description: Locos by Gibster
+* Author:  TheGibster#7581
+* Gauge: Standard
+* Contains: rail speeder, A5a cameloback
+* Texture Varients: Yes
+* Tags: Steam Locomotive, MOW equipment
 
 
 [GWR Addon](https://drive.google.com/drive/folders/19S8vmwAk2lw7YPrAnuGkRZqFvV0QqeR2)
