@@ -113,7 +113,14 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Texture Variants: Supported
 * Tags: European Stock, German Stock, Freight Stock, Diesel Locomotives
 
-[Gibster's Locomotive Pack](https://www.curseforge.com/minecraft/texture-packs/gibsters-locomotive-pack(
+[Gibseter's Freight Pack](https://www.curseforge.com/minecraft/texture-packs/gibsters-freight-pack)
+* Description: Freight cars from Gibster
+* Author:  TheGibster#7581
+* Gauge: Standard
+* Contains: Helium(gas/liquid) car,Ortner aggregate hopper car, gondolla
+* Tags: Freight Stock
+
+[Gibster's Locomotive Pack](https://www.curseforge.com/minecraft/texture-packs/gibsters-locomotive-pack)
 * Description: Locos by Gibster
 * Author:  TheGibster#7581
 * Gauge: Standard
