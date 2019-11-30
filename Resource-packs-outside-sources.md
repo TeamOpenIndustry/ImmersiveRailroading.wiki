@@ -382,3 +382,9 @@ Many users have made resource packs of rolling stock and engines. This list is (
 * Gauge: ?
 * Contains: 3 eras of track
  
+[Welsh Highland Railway](https://www.curseforge.com/minecraft/texture-packs/welsh-highland-railway)
+* Description: Locomotives and cards from the narrow gauge railway
+* Author: Larky2k
+* Gauge: narrow?
+* Cotains: Electric, steam, Diesel Locos, freight cars, pax cars
+* Tags: European stock,
