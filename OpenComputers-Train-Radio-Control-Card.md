@@ -3,7 +3,7 @@ The Train Radio-control Card provides greater control over locomotive automation
 To use the Radio-control Card, it must first be linked with locomotive. Right-clicking a locomotive will link the card to it. Shift-Right-clicking unlinks the card.
 Note that only configured locomotives can be used with the Card. Specifically, the configuration .json for the locomotive must define
 
-<code>hasRadioEquipment = true</code>
+<code>"radio_equipped":true</code>
 
 Alternatively, this requirement can be disabled by modifying the IR balance configuration file such that 
 
