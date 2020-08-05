@@ -1,4 +1,4 @@
-The Detector Augment is used to check what locomotive/stock is passing overhead.  Right click on a track segment to apply the augment.  It can be filtered by right clicking on the augment with a locomotive or rolling stock item.
+The Detector Augment is used to check what locomotive/stock is passing overhead.  Right click on a track segment to apply the augment. Like any augment, it may be removed from the track by right-clicking with the wrench. It can be filtered by right clicking on the augment with a locomotive or rolling stock item.
 
 By default, the detector outputs a redstone signal of there is a locomotive or other stock above it.
 
