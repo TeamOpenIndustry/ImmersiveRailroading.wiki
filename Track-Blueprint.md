@@ -28,13 +28,13 @@ This setting shows up only for Turn and Switch types.  It determines how large/l
 
 ### Rail Bed:
 
-This setting determines what visual rail bed should be placed between the rail ties.  This option is useful for debugging when you want to see where the track blocks will actually be placed.  Entries are pulled from the railBed ore dictionary and can be added to.
+This setting determines what visual rail bed should be placed between the rail ties.  This option is useful for debugging when you want to see where the track blocks will actually be placed. Entries are pulled from the `railBed` ore dictionary and can be added to. If you right-click on track in the world with the Track Blueprint in your offhand, the blueprint will mimic the rail bed of the track you clicked on.
 
 ![Brick Rail Bed](https://i.imgur.com/Zu2VdHP.png)
 
 ### Rail Bed Fill:
 
-This setting is useful for building bridges.  It auto-places blocks from your inventory under the rail bed as it builds the tracks.  It uses the same railBed ore dictionary.
+This setting is useful for building bridges.  It auto-places blocks from your inventory under the rail bed as it builds the tracks. It uses the same `railBed` ore dictionary. If you shift-right-click on track in the world with the Track Blueprint in your offhand, the blueprint will mimic the rail bed fill of the track you clicked on.
 
 ![Bed Fill](https://i.imgur.com/zErK2Jt.png)
 
