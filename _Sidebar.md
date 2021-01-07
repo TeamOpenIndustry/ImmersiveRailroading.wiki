@@ -34,5 +34,5 @@
 ## APIs
 ### [Computer APIs](Computer-APIs)
 ## Resource Packs
-### [Model.json](Model-JSON)
+### [Model.json](Model.json)
 ### [Performance](Rolling-stock-performance)
