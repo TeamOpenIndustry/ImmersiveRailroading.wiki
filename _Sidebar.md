@@ -1,10 +1,10 @@
-# [Home](https://github.com/cam72cam/ImmersiveRailroading/wiki)
+# [Home](Home)
 ## Guides
 ### [Getting Started](Getting-Started)
 ### [Custom Curves](Custom-Curves)
 ### [Open Computers](Open-Computers)
-### [Driving: Diesel](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Driving:-Diesel-Locomotives)
-### [Driving: Steam](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Driving:-Steam-Locomotives)
+### [Driving: Diesel](Driving:-Diesel-Locomotives)
+### [Driving: Steam](Driving:-Steam-Locomotives)
 ## Crafting
 ### [Blueprint Book](Blueprint-Book)
 ### [Track Blueprint](Track-Blueprint)
