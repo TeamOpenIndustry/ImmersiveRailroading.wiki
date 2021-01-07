@@ -3,8 +3,8 @@
 ### [Getting Started](Getting-Started)
 ### [Custom Curves](Custom-Curves)
 ### [Open Computers](Open-Computers)
-### [Driving: Diesel](Driving:-Diesel-Locomotives)
-### [Driving: Steam](Driving:-Steam-Locomotives)
+### [Driving: Diesel](Driving\:-Diesel-Locomotives)
+### [Driving: Steam](Driving\:-Steam-Locomotives)
 ## Crafting
 ### [Blueprint Book](Blueprint-Book)
 ### [Track Blueprint](Track-Blueprint)
