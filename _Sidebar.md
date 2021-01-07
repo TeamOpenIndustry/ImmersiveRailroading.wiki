@@ -3,8 +3,6 @@
 ### [Getting Started](Getting-Started)
 ### [Custom Curves](Custom-Curves)
 ### [Open Computers](Open-Computers)
-### [Customizing IR](Customizing-IR)
-### [Known Conflicts](Known-Conflicts)
 ## Driving Locomotives
 ### [Driving Diesel](Driving-Diesel-Locomotives)
 ### [Driving Steam](Driving-Steam-Locomotives)
@@ -28,10 +26,13 @@
 ### [Item Loader/Unloader](Augment-Item)
 ### [Fluid Loader/Unloader](Augment-Fluid)
 ### [Speed Retarder](Augment-Speed-Retarder)
+# Misc Info
+### [Customizing IR](Customizing-IR)
+### [Known Conflicts](Known-Conflicts)
+### [Resource Pack List](Resource-packs-outside-sources)
 # Technical References
 ## APIs
 ### [Computer APIs](Computer-APIs)
 ## Resource Packs
 ### [Model.json](Model-JSON)
 ### [Performance](Rolling-stock-performance)
-### [Resource Pack List](Resource-packs-outside-sources)
