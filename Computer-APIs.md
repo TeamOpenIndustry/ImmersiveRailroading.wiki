@@ -1,5 +1,5 @@
 # Overview
-IR is fully compatible with [OpenComputers], and mostly compatible with [ComputerCraft]. You can find a Getting Started Guide for using IR with OC [here](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Open-Computers).
+IR is fully compatible with [OpenComputers](https://www.curseforge.com/minecraft/mc-mods/opencomputers), and mostly compatible with ComputerCraft. You can find a Getting Started Guide for using IR with OC [here](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Open-Computers).
 
 ## Augments
 All augments interface with OC via an Adapter block, and are exposed using the `components` API. They will also fire OpenComputers events, using the name `ir_train_overhead`; you can listen for them with:
