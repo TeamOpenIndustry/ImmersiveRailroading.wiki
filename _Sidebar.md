@@ -1,5 +1,5 @@
-# [Home](Home)
-## Guides
+### [Home](Home)
+# Guides
 ### [Getting Started](Getting-Started)
 ### [Custom Curves](Custom-Curves)
 ### [Open Computers](Open-Computers)
@@ -7,27 +7,28 @@
 ### [Driving Diesel](Driving-Diesel-Locomotives)
 ### [Driving Steam](Driving-Steam-Locomotives)
 ### [Automated Driving](OpenComputers-Train-Radio-Control-Card)
-## Crafting
+# Tools
 ### [Blueprint Book](Blueprint-Book)
 ### [Track Blueprint](Track-Blueprint)
 ### [Golden Spike](Golden-Spike)
 ### [Large Wrench](Large-Wrench)
 ### [Coupling Hook](Coupling-Hook)
 ### [Conductor's Whistle](Conductor-Whistle)
-## Machines
+# Machines
 ### [Track Roller](Track-Roller)
 ### [Casting Basin](Casting-Basin)
 ### [Steam Hammer](Steam-Hammer)
 ### [Plate Rolling Machine](Plate-Rolling-Machine)
 ### [Boiler Roller](Boiler-Roller)
-## Augments
+# Augments
 ### [Detector](Augment-Detector)
 ### [Locomotive Control](Augment-Control)
 ### [Item Loader/Unloader](Augment-Item)
 ### [Fluid Loader/Unloader](Augment-Fluid)
 ### [Speed Retarder](Augment-Speed-Retarder)
-## Info
+# Miscellaneous Info
 ### [Performance](Rolling-stock-performance)
 ### [Resource Packs](Resource-packs-outside-sources)
 ### [Customizing IR](Customizing-IR)
 ### [Known Conflicts](Known-Conflicts)
+### [Computer APIs](Computer-APIs)
