@@ -3,9 +3,9 @@
 ### [Getting Started](Getting-Started)
 ### [Custom Curves](Custom-Curves)
 ### [Open Computers](Open-Computers)
-### Driving Locomotives
-#### [Driving Diesel](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Driving:-Diesel-Locomotives)
-#### [Driving Steam](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Driving:-Steam-Locomotives)
+## Driving Locomotives
+### [Driving Diesel](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Driving:-Diesel-Locomotives)
+### [Driving Steam](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Driving:-Steam-Locomotives)
 ## Crafting
 ### [Blueprint Book](Blueprint-Book)
 ### [Track Blueprint](Track-Blueprint)
