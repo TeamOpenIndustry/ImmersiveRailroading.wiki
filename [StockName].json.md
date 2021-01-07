@@ -1,0 +1,1 @@
+This page is a stub for documenting the [StockName].json format.
