@@ -6,6 +6,7 @@
 ## Driving Locomotives
 ### [Driving Diesel](Driving-Diesel-Locomotives)
 ### [Driving Steam](Driving-Steam-Locomotives)
+### [Automated Driving](OpenComputers-Train-Radio-Control-Card)
 ## Crafting
 ### [Blueprint Book](Blueprint-Book)
 ### [Track Blueprint](Track-Blueprint)
@@ -19,14 +20,12 @@
 ### [Steam Hammer](Steam-Hammer)
 ### [Plate Rolling Machine](Plate-Rolling-Machine)
 ### [Boiler Roller](Boiler-Roller)
-## Augments
+## Augments:
 ### [Detector](Augment-Detector)
 ### [Locomotive Control](Augment-Control)
 ### [Item Loader/Unloader](Augment-Item)
 ### [Fluid Loader/Unloader](Augment-Fluid)
 ### [Speed Retarder](Augment-Speed-Retarder)
-## Automation
-### [Train Radio-Control Card](OpenComputers-Train-Radio-Control-Card)
 ## Info
 ### [Performance](Rolling-stock-performance)
 ### [Resource Packs](Resource-packs-outside-sources)
