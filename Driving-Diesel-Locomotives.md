@@ -14,6 +14,5 @@ Add a line that says: "I:lava=200" then save the file and restart Minecraft.
 Before driving the locomotive, you need to fuel it. while riding it, right-click and a window pops up. Put your fuel container in the left slot and you'll see the tank fill up. You can also load the fuel using a [Fluid Loader Augment.](https://github.com/TeamOpenIndustry/ImmersiveRailroading/wiki/Augment-Fluid) Then, you need to turn it on using the On/Off control. Once it's running, the temperature will start rising, the throttle will be limited until it's warm, but trying to increase throttle will help it warm-up faster. Once the temperature is over 76°C, the loco should be able to start moving. Use the "Brakes Neutral" control to unlock the brakes. To avoid wheel-slip, gradually increase the throttle and let the loco accelerate. 
 
 ## TIPS
-To regulate speeds, use a combination of brake and throttle so that the loco doesn't accelerate or decelerate. When driving a fast or heavy train, you won't be able to stop very quickly. Plan ahead for stops and start slowing down well in advance.
-
-The longer the throttle is at a high level, the faster the temperature will rise. If the temperature bar goes red, then the loco will shut down until it cools-off to normal temperature.
+* To regulate speeds, use a combination of brake and throttle so that the loco doesn't accelerate or decelerate. When driving a fast or heavy train, you won't be able to stop very quickly. Plan ahead for stops and start slowing down well in advance.
+* The longer the throttle is at a high level, the faster the temperature will rise. If the temperature bar goes red, then the loco will shut down until it cools-off to normal temperature.
