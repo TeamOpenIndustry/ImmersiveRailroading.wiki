@@ -20,7 +20,7 @@
 ### [Steam Hammer](Steam-Hammer)
 ### [Plate Rolling Machine](Plate-Rolling-Machine)
 ### [Boiler Roller](Boiler-Roller)
-## Augments:
+## Augments
 ### [Detector](Augment-Detector)
 ### [Locomotive Control](Augment-Control)
 ### [Item Loader/Unloader](Augment-Item)
