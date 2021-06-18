@@ -7,6 +7,8 @@ If you don't have any of these mods installed, you can add minecraft lava as a f
 
 Add a line that says: "I:lava=200" then save the file and restart Minecraft.
 
+Another alternative is to set fuelRequired to "false" in "immersiverailroading.cfg" or via the config menu. (numpad /)
+
 ## CONTROLS
 ![](https://i.imgur.com/R1llLwx.png)
 
