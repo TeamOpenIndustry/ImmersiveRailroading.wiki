@@ -1,6 +1,6 @@
 ### [Home](Home)
 # Guides
-### [/wiki/Getting Started](Getting-Started)
+### [Getting Started](/wiki/Getting-Started)
 ### [Custom Curves](Custom-Curves)
 ### [Open Computers](Open-Computers)
 ## Driving Locomotives
