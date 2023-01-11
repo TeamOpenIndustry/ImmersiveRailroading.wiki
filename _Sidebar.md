@@ -1,6 +1,6 @@
 ### [Home](Home)
 # Guides
-### [Getting Started](/wiki/Getting-Started)
+### [Getting Started](/TeamOpenIndustry/ImmersiveRailroading/wiki/Getting-Started)
 ### [Custom Curves](Custom-Curves)
 ### [Open Computers](Open-Computers)
 ## Driving Locomotives
