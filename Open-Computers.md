@@ -15,7 +15,7 @@ Placing a Adaptor next to or under a Loco Control Augment provides the following
 
 * setThrottle(number): Sets the throttle to a value between -1 and 1 (reverse/forward)
 * setBrake(number): Sets the brake to a value between 0 and 1
-* horn(): fires off the locomotive's horn
+* setHorn(number): fires off the locomotive's horn for the given number of ticks
 * getPos(): returns the augment's position
 * getAugmentType(): returns the augment's type
 
