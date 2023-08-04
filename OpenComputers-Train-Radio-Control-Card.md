@@ -16,11 +16,11 @@ The Card can now control the train in a similar fashion to the Locomotive Contro
 
 * setThrottle(number): Sets the throttle to a value between -1 and 1 (reverse/forward)
 * setBrake(number): Sets the brake to a value between 0 and 1
-* horn(): fires off the locomotive's horn
+* setHorn(number): fires off the locomotive's horn for the given number of ticks
 * bell(): rings the locomotive bell
 * getPos(): returns the locomotive's world position
 * getLinkUUID(): returns the UUID of the linked loco
 
 
-An important thing to take care of is that the Card has a limited range and power cost. By default, the range is 500m, and the RF cost per metre is 0. 
-These can be modified in the balance config under RadioRange and RadioCostPerMetre.
+An important thing to take care of is that the Card has a limited range and power cost. By default, the range is 500m, and the RF cost per meter is 0. 
+These can be modified in the balance config under RadioRange and RadioCostPerMeter.
