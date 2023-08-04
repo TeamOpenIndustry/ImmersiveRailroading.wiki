@@ -12,7 +12,7 @@ The component name is `ir_augment_control`. To learn more about this augment, se
 ```
 setThrottle(number): sets the throttle to a value between -1 and 1, where -1 is full-reverse and 1 is full-forward
 setBrake(number): sets the brake to a value between 0 and 1
-horn(): fires off the locomotive's horn
+setHorn(number): fires off the locomotive's horn for the given number of ticks
 getPos(): returns the augment's position
 getAugmentType(): returns the augment's type
 ```
