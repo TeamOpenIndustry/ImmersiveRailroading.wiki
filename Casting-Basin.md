@@ -11,7 +11,9 @@ It is built from:
 *  63 x Steel Scaffolding
 *   1 x Block of Steel
 
-![The Basin before assembly](https://i.imgur.com/BpYYUXC.png)
+
+![Casting Basin Layers](https://i.imgur.com/JAO5wRN.png)
+
 
 Power is input through the top of the machine, on the color-coded yellow/orange block.
 
